@@ -4,6 +4,7 @@ Shader "SD Character Builder/Toon"
     {
         [MainColor] _BaseColor ("Color", Color) = (1,1,1,1)
         [MainTexture] _BaseMap ("Texture", 2D) = "white" {}
+        _MapStrength ("Texture Strength", Range(0,1)) = 1
         _ShadeTint ("Shade Tint", Color) = (0.80,0.74,0.84,1)
         _ShadeStep ("Shade Step", Range(-1,1)) = -0.05
         _ShadeSoft ("Shade Softness", Range(0.001,0.5)) = 0.06
@@ -31,6 +32,7 @@ Shader "SD Character Builder/Toon"
         CBUFFER_START(UnityPerMaterial)
             float4 _BaseMap_ST;
             half4 _BaseColor;
+            half _MapStrength;
             half4 _ShadeTint;
             half _ShadeStep, _ShadeSoft, _Unlit, _VertexColor;
             float _SrcBlend, _DstBlend, _ZWrite, _Cull, _Stencil, _StencilComp, _StencilPass, _Nearer;
@@ -68,7 +70,8 @@ Shader "SD Character Builder/Toon"
             #pragma fragment frag
             half4 frag (V i, bool front : SV_IsFrontFace) : SV_Target
             {
-                half4 c = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, i.uv) * _BaseColor * half4(i.tint.rgb, 1);
+                half4 map = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, i.uv);
+                half4 c = half4(lerp(1, map.rgb, _MapStrength), map.a) * _BaseColor * half4(i.tint.rgb, 1);
                 Light l = GetMainLight();
                 float3 n = normalize(i.n) * (front ? 1.0 : -1.0);
                 half lit = smoothstep(_ShadeStep - _ShadeSoft, _ShadeStep + _ShadeSoft, dot(n, _SDLightOverride.w > 0.5 ? normalize(_SDLightOverride.xyz) : l.direction));

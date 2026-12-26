@@ -87,6 +87,8 @@ namespace SDCharacterBuilder
         [Tooltip("The second look: a soft vinyl figure")] public Shader vinylShader;
         public List<Slot> slots = new List<Slot>();
         public List<IrisOption> irises = new List<IrisOption>();
+        /// <summary>Shade of the muscles, front and back side by side.</summary>
+        public Texture2D muscleShade;
         [Tooltip("Pupils that replace the usual one, for example snake slits")]
         public List<PupilOption> pupils = new List<PupilOption>();
         [Tooltip("Textures used by a material name, for example blush masks")]

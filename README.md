@@ -16,11 +16,11 @@ Click the picture to watch it on YouTube (1 minute).
 
 ## Features
 
-- Over 60 hair parts and 25 moustaches and beards, plus eyes, eyebrows, mouths, blush, ears, horns, wings and tails
-- Modern, fantasy and sci-fi outfits with hats, gloves and shoes. Hair is tucked in under hats
+- Over 60 hair parts and 26 moustaches and beards, plus eyes, eyebrows, mouths, blush, ears, horns, wings and tails
+- Modern, fantasy and sci-fi outfits with hats, gloves and shoes, and 76 period outfits: Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea and royalty. Hair is tucked in under hats
 - Change the colors of hair, eyes, skin and clothes, with a palette or your own color
-- Sliders for body shape, neck, arms, eyes, eyebrows, ears, horns, hair, wings and tails. Clothes follow the body
-- Gear for both hands, the back and the waist: 46 weapons, tools and shields from swords, spears and bows to rifles and beam sabers, with sliders for place, angle and size
+- Sliders for body shape, neck, arms, eyes, eyebrows, ears, horns, hair, wings and tails. Clothes follow the body. Muscles can be added
+- Gear for both hands, the back and the waist: 49 weapons, tools and shields from swords, spears and bows to rifles and beam sabers, with sliders for place, angle and size
 - Hair, long beards, animal ears and tails swing when the character moves
 - 7 expressions and 145 motions: 73 for everyday life and work, 72 for fights. In the customizer a motion lends the character its weapon or tool, and fight motions follow the hand that holds the weapon
 - Save and load characters, and export them as prefab, merged prefab, FBX or GLB

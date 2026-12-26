@@ -63,8 +63,8 @@ A chat window that cannot open your project folder is not enough for this.
 |---|---|
 | Head | Hair, Eyes, Eyebrows, Mouth, Blush, Beard (mustache and beard), Ears, Horns |
 | Body | Body, Wings, Tail |
-| Outfit | Hat, Top, Bottom, Gloves, Shoes, Default (basic outfit) |
-| Gear | Left hand, Right hand, Back, Waist: 46 items: swords, axes, hammers, spears, staffs, bows, shields, guns, beam weapons, grenades and work tools, with position, angle and size sliders |
+| Outfit | Hat, Top, Bottom, Gloves, Shoes, Default (basic outfit). Modern, fantasy, sci-fi and 76 period outfits (Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea, royalty) |
+| Gear | Left hand, Right hand, Back, Waist: 49 items: swords, axes, hammers, spears, staffs, bows, shields, guns, beam weapons, grenades and work tools, with position, angle and size sliders |
 | Motion | Daily (moving, resting, greetings and feelings, dances, work) and Combat (by weapon): 145 motions to try on the character. A motion that needs a weapon or a tool puts it in the hand while it plays |
 
 - Click a picture to wear a part. **None** takes it off.
@@ -74,7 +74,7 @@ A chat window that cannot open your project folder is not enough for this.
 - Mustache and beard are chosen separately and can be mixed. Each has sliders for position, width, height and thickness, and its own color; until you pick one it follows the hair. **Random** gives them to male characters only.
 - A hat may hide parts it has no room for. They come back when the hat is taken off.
 - Press a motion to play it and **Stop** to stand still again. Motions are for trying out: FBX, GLB and prefab files contain no motion. The clips are Humanoid clips in `Packages/com.bluestargames.sdcharacterbuilder/Animations`, and you can use them in your own Animator.
-- The **Body** tab has body shape sliders (shoulders, chest, waist, hips, ankles), neck length and arm position. Clothes follow the body shape.
+- The **Body** tab has body shape sliders (shoulders, chest, waist, hips, ankles, muscles), neck length and arm position. Clothes follow the body shape.
 
 ### Buttons below the parts
 
@@ -138,7 +138,7 @@ public class CharacterExample : MonoBehaviour
 | `Equip(slot, index)`, `GetEquipped(slot)` | Wear a part, or read which one is worn |
 | `Catalog.Find(slot).modules` | List of parts for a slot |
 | `SetColor`, `ClearColor`, `ChannelsOf(slot)` | Colors, and which ones a part uses |
-| `SetBody(key, value)` | Body shape from -1 to 1. Keys: `Body_Shoulders`, `Body_Chest`, `Body_Waist`, `Body_Hips`, `Body_Ankles` |
+| `SetBody(key, value)` | Body shape from -1 to 1. Keys: `Body_Shoulders`, `Body_Chest`, `Body_Waist`, `Body_Hips`, `Body_Ankles`. `Body_Muscle` goes from 0 to 1 |
 | `Neck`, `ArmsDown` | 0 to 1 |
 | `SetExpression(name)` | `""`, `Smile`, `Talk`, `Sad`, `Blink`, `><`, `O_O` |
 | `Look(direction)` | Moves the irises: x -1 to 1 = to the right or left of the character, y -1 to 1 = down or up. Can be called every frame, and works on a merged character too |

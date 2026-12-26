@@ -779,6 +779,405 @@ GLB로 내보내기|Export as GLB|导出为GLB|GLBで書き出す
 접힌 단과 양말|Cuffs and socks|翻边和袜子|折り返しと靴下
 허리띠와 끈|Belt and laces|腰带和系带|ベルトとひも
 깃|Collar|衣领|襟
+풀비어드|Full beard|络腮胡|フルビアード
+근육량|Muscles|肌肉量|筋肉量
+눈꺼풀 선|Eyelid crease|双眼皮线|まぶたの線
+스틸 회색|Steel grey|钢灰色|スチールグレー
+원시인 사냥꾼|Stone Age hunter|原始猎人|原始の狩人
+가죽옷|Hide clothes|皮衣|革の服
+얼룩|Spots|斑点|まだら
+가죽 끝|Hide edges|皮边|革の端
+가죽 치마|Hide skirt|皮裙|革のスカート
+얼룩과 속천|Spots and lining|斑点和里布|まだらと裏地
+가죽끈|Leather cords|皮绳|革ひも
+가죽신|Hide shoes|皮鞋|革の靴
+발목 털|Ankle fur|脚踝毛|足首の毛皮
+빙하기 사냥꾼|Ice Age hunter|冰河猎人|氷河期の狩人
+가죽|Leather|皮革|革
+검은 털|Black fur|黑毛皮|黒い毛皮
+소매|Sleeves|袖子|袖
+힘줄 실밥|Sinew stitching|筋线缝|腱の縫い目
+털 자락|Fur hem|毛边|毛皮のすそ
+가죽 바지|Hide pants|皮裤|革のズボン
+묶은 끈|Tied cords|绑绳|結びひも
+털|Fur|毛皮|毛皮
+밑창|Soles|鞋底|靴底
+검은 털모자|Black fur hat|黑毛帽|黒い毛皮帽
+앞 털|Front fur|前毛|前の毛皮
+붉은 끈|Red cord|红绳|赤いひも
+빙하기 사냥꾼 모자|Ice Age hunter hat|冰河猎人帽子|氷河期の狩人の帽子
+원시인 원피스|Stone Age dress|原始连衣裙|原始のワンピース
+어깨 털|Shoulder fur|肩毛|肩の毛皮
+짐승 이빨|Animal teeth|兽牙|獣の牙
+목걸이 끈|Necklace cord|项链绳|首飾りのひも
+속천|Lining|里布|裏地
+꼰 가죽끈|Braided leather|编皮绳|編んだ革ひも
+원시인 족장|Stone Age chief|原始酋长|原始の族長
+털 망토와 덧댄 가죽|Fur cape, patches|毛披风和皮补丁|毛皮マントと当て革
+뼈|Bone|骨|骨
+원시인 족장 머리띠|Stone Age chief headband|原始酋长头带|原始の族長の鉢巻き
+원시인 투피스|Stone Age two-piece|原始两件套|原始のツーピース
+가죽 윗도리|Hide top|皮上衣|革の上着
+손목 끈|Wrist cords|腕绳|手首のひも
+샌들|Sandals|凉鞋|サンダル
+로마 군단병|Roman legionary|罗马军团兵|ローマ軍団兵
+옷|Clothes|衣服|服
+띠 사이 선|Band lines|甲带线|帯の間の線
+판갑|Plate armour|板条甲|板の鎧
+가죽 띠와 허리띠|Straps and belt|皮带和腰带|革帯とベルト
+징|Rivets|铆钉|鋲
+투구|Helmet|头盔|兜
+어두운 선|Dark lines|深色线|暗い線
+로마 군단병 투구|Roman legionary helmet|罗马军团兵头盔|ローマ軍団兵の兜
+붉은 깃|Red crest|红盔缨|赤い飾り羽
+깃 달린 군단병 투구|Crested legionary helmet|羽饰军团兵头盔|羽飾りの軍団兵の兜
+로마 사슬 갑옷|Roman mail|罗马锁甲|ローマの鎖鎧
+사슬 바탕과 어깨판|Mail and shoulders|锁甲和肩甲|鎖と肩当て
+사슬|Chainmail|锁甲|鎖
+금테|Gold rim|金边|金の縁
+로마 사슬 갑옷 투구|Roman mail helmet|罗马锁甲头盔|ローマの鎖鎧の兜
+파랑 군단병|Blue legionary|蓝衣军团兵|青い軍団兵
+쇠 띠와 버클|Metal belt, buckle|铁带和扣|鉄帯とバックル
+로마 장군|Roman general|罗马将军|ローマ将軍
+보라 단|Purple hem|紫边|紫の縁
+근육 갑옷|Muscle armour|肌肉甲|筋肉鎧
+치마와 흰 띠|Skirt, white sash|裙和白带|スカートと白帯
+쇠 띠|Metal bands|铁带|鉄の帯
+백인대장|Centurion|百夫长|百人隊長
+비늘 바탕과 등 띠|Scale base, straps|鳞甲底和背带|鱗の下地と背帯
+비늘과 어깨판|Scales, shoulders|鳞片和肩甲|鱗と肩当て
+금 징|Gold rivets|金铆钉|金の鋲
+정강이받이|Shin guards|护胫|すね当て
+백인대장 투구|Centurion helmet|百夫长头盔|百人隊長の兜
+금빛 장군|Golden general|金甲将军|金の将軍
+등의 흰 띠|White back sash|背部白带|背の白帯
+금 갑옷|Gold armour|金甲|金の鎧
+가죽 띠|Leather strap|皮带|革帯
+흰 허리천|White waist cloth|白腰布|白い腰布
+금 투구|Gold helmet|金盔|金の兜
+어두운 금 무늬|Dark gold pattern|暗金花纹|暗い金の模様
+금빛 장군 투구|Golden general helmet|金甲将军头盔|金の将軍の兜
+검은 갑옷 장군|Black general|黑甲将军|黒い将軍
+근육 줄|Muscle lines|肌肉线|筋肉の線
+검은 갑옷|Black armour|黑甲|黒い鎧
+검은 띠|Black sash|黑带|黒い帯
+망토 장군|Cloaked general|披风将军|マントの将軍
+옷과 망토|Clothes and cape|衣服和披风|服とマント
+망토 안쪽|Cape lining|披风内里|マントの裏
+망토 장군 투구|Cloaked general helmet|披风将军头盔|マントの将軍の兜
+초록 장수|Green general|绿袍将军|緑の武将
+깃과 어두운 선|Collar, dark lines|衣领和深色线|襟と暗い線
+갑옷|Armour|铠甲|鎧
+미늘|Scale plates|甲片|小札板
+미늘 사이 선|Plate lines|甲片线|小札の間の線
+장화|Boots|长靴|長靴
+금 장식과 미늘|Gold trim, plates|金饰和甲片|金飾りと小札
+초록 장수 투구|Green general helmet|绿袍将军头盔|緑の武将の兜
+파랑 장수|Blue general|蓝袍将军|青の武将
+투구와 미늘|Helmet, plates|头盔和甲片|兜と小札
+미늘 사이 선과 안쪽|Plate lines, lining|甲片线和内里|小札の線と裏
+파랑 장수 투구|Blue general helmet|蓝袍将军头盔|青の武将の兜
+빨강 장수|Red general|红袍将军|赤の武将
+술 과 테두리|Tassel and trim|流苏和边|房と縁
+빨강 장수 투구|Red general helmet|红袍将军头盔|赤の武将の兜
+흰 옷 장수|White general|白袍将军|白の武将
+흰 옷 장수 투구|White general helmet|白袍将军头盔|白の武将の兜
+짐승 어깨 장수|Beast general|兽肩将军|獣肩の武将
+둥근 쇠판 장수|Disc armour|明光铠|円板の鎧
+삼국지 병사|Three Kingdoms soldier|三国士兵|三国志の兵士
+은빛 여장수|Silver lady general|银甲女将|銀の女武将
+농부|Farmer|农夫|農夫
+저고리|Jacket top|短袄|上着の衣
+깃과 허리띠|Collar and belt|衣领和腰带|襟と帯
+허리띠 줄|Belt stripes|腰带条纹|帯の線
+속옷|Undergarment|内衣|下着
+짚신|Straw sandals|草鞋|わらじ
+마을 처녀|Village girl|村姑|村娘
+끈과 안쪽 깃|Cords, inner collar|绳和内领|ひもと内襟
+버선|Socks|布袜|足袋
+선비|Scholar|书生|書生
+도포|Robe|道袍|道袍
+소매 안쪽과 허리띠 줄|Sleeve lining, belt|袖里和腰带纹|袖の裏と帯の線
+두건|Hood|头巾|頭巾
+주름과 안쪽|Pleats and lining|褶和内里|ひだと裏
+선비 두건|Scholar hood|书生头巾|書生の頭巾
+귀부인|Noble lady|贵妇|貴婦人
+겉옷|Coat|外袍|上衣
+어깨 덮개와 허리띠|Shawl and belt|披肩和腰带|肩掛けと帯
+금 단|Gold hem|金边饰|金の縁取り
+흰 속옷|White undergarment|白内衣|白い下着
+흰 치마|White skirt|白裙|白いスカート
+올린 머리|Updo|盘发|結い髪
+구슬|Beads|珠子|玉
+귀부인 머리 장식|Noble lady hairpiece|贵妇发饰|貴婦人の髪飾り
+상인|Merchant|商人|商人
+관|Crown cap|冠帽|冠
+상인 모자|Merchant hat|商人帽子|商人の帽子
+검은 맹장|Fierce general|黑甲猛将|黒い猛将
+붉은 옷|Red clothes|红衣|赤い服
+띠 장식과 비늘|Belt trim, scales|带饰和鳞片|帯飾りと鱗
+붉은 치마|Red skirt|红裙|赤いスカート
+비늘|Scales|鳞片|鱗
+금관|Gold crown|金冠|金冠
+붉은 보석과 깃 끝|Red gem, plume tips|红宝石和羽尖|赤い宝石と羽先
+흰 깃|White plume|白羽|白い羽
+검은 맹장 관|Fierce general crown|黑甲猛将冠|黒い猛将の冠
+분홍 궁중 옷|Pink court dress|粉色宫装|桃色の宮廷服
+깃과 소매 안쪽|Collar, sleeve lining|衣领和袖里|襟と袖の裏
+소매 끝|Cuffs|袖口|袖口
+주름 선|Pleat lines|褶线|ひだの線
+붉은 여장수|Red lady general|红衣女将|赤い女武将
+허리띠와 팔 보호대|Belt, arm guards|腰带和护臂|帯と腕当て
+버클과 안쪽 깃|Buckle, inner collar|扣和内领|バックルと内襟
+남쪽 부족 왕|Tribal king|南蛮王|南方の王
+털가죽|Fur pelt|兽皮|毛皮の皮
+뼈 장식|Bone trim|骨饰|骨飾り
+눈구멍|Eye holes|眼孔|目の穴
+남쪽 부족 왕 머리띠|Tribal king headband|南蛮王头带|南方の王の鉢巻き
+재상|Chancellor|丞相|宰相
+앞 천|Front cloth|前布|前布
+재상 관|Chancellor crown|丞相冠|宰相の冠
+의원|Physician|医师|医者
+병|Gourd|葫芦|瓶
+병 띠|Gourd strap|葫芦带|瓶の帯
+의원 두건|Physician hood|医师头巾|医者の頭巾
+검은 곤룡포|Black emperor robe|黑色龙袍|黒い龍袍
+곤룡포|Emperor robe|衮服|袞服
+금 단과 무늬|Gold hem, pattern|金边和花纹|金の縁と模様
+붉은 속치마|Red underskirt|红衬裙|赤い下スカート
+금테와 금판|Gold rim, plate|金边和金板|金の縁と金板
+구슬 줄|Bead strings|旒珠|玉すだれ
+검은 곤룡포 관|Black emperor robe crown|黑色龙袍冠|黒い龍袍の冠
+노란 용포|Yellow emperor robe|黄色龙袍|黄色い龍袍
+용포|Dragon robe|龙袍|龍袍
+구름 줄|Cloud lines|云纹线|雲の線
+구름 바탕|Cloud base|云纹底|雲の下地
+흰 줄|White lines|白线|白い線
+노란 용포 관|Yellow emperor robe crown|黄色龙袍冠|黄色い龍袍の冠
+노란 도사|Yellow taoist|黄袍道士|黄衣の道士
+깃과 단|Collar and hem|衣领和边|襟と縁
+단|Hem|边|縁取り
+노란 도사 두건|Yellow taoist hood|黄袍道士头巾|黄衣の道士の頭巾
+흰 도사|White taoist|白袍道士|白衣の道士
+어깨에 두른 천|Shoulder cloth|披肩布|肩の布
+흰 도사 두건|White taoist hood|白袍道士头巾|白衣の道士の頭巾
+흰 책사|White strategist|白衣谋士|白衣の軍師
+학창의|Crane robe|鹤氅|鶴氅
+옆 천|Side cloth|侧布|脇の布
+하늘색 띠|Sky blue sash|天蓝带|空色の帯
+별 장식|Star trim|星饰|星飾り
+흰 책사 관|White strategist crown|白衣谋士冠|白衣の軍師の冠
+옥색 책사|Teal strategist|青衣谋士|青緑の軍師
+옥색 소매|Teal sleeves|青绿袖|青緑の袖
+붉은 보석|Red jewel|红玉石|紅玉
+옥색 책사 관|Teal strategist crown|青衣谋士冠|青緑の軍師の冠
+황건적 농민|Turban farmer|黄巾农民|黄巾の農民
+속옷 줄|Undergarment lines|内衣线|下着の線
+감개 천|Wrap cloth|缠布|巻き布
+감개 줄|Wrap stripes|缠布线|巻き布の線
+황건적 농민 두건|Turban farmer hood|黄巾农民头巾|黄巾の農民の頭巾
+갈색 황건적|Brown turban rebel|褐衣黄巾|茶色の黄巾兵
+깃과 소매 끝, 허리띠|Collar, cuffs, belt|领、袖口和腰带|襟と袖口と帯
+가슴 천|Chest cloth|胸布|胸当て布
+갈색 황건적 두건|Brown turban rebel hood|褐衣黄巾头巾|茶色の黄巾兵の頭巾
+황건적 두목|Turban leader|黄巾头目|黄巾の頭目
+어깨 가죽과 허리띠|Shoulder hide, belt|肩皮和腰带|肩革と帯
+황건적 두목 두건|Turban leader hood|黄巾头目头巾|黄巾の頭目の頭巾
+갈색 등갑병|Brown rattan soldier|褐色藤甲兵|茶色の藤甲兵
+등나무 틈과 허리띠|Rattan gaps, belt|藤缝和腰带|藤の隙間と帯
+등나무 줄기|Rattan|藤条|藤
+등나무 틈|Rattan gaps|藤缝|藤の隙間
+테|Rim|框|枠
+갈색 등갑병 투구|Brown rattan soldier helmet|褐色藤甲兵头盔|茶色の藤甲兵の兜
+금빛 등갑병|Golden rattan soldier|金色藤甲兵|金色の藤甲兵
+허리띠와 매듭|Belt and knot|腰带和结|帯と結び目
+등나무 틈과 안쪽|Rattan gaps, lining|藤缝和内里|藤の隙間と裏
+테와 살|Rim and ribs|框和骨|枠と骨
+금빛 등갑병 투구|Golden rattan soldier helmet|金色藤甲兵头盔|金色の藤甲兵の兜
+등갑병 대장|Rattan captain|藤甲兵队长|藤甲兵の隊長
+등나무 줄기와 어깨|Rattan, shoulders|藤条和肩|藤と肩
+짚 허리띠|Straw belt|草腰带|わらの帯
+등나무 줄기와 장식|Rattan and trim|藤条和饰|藤と飾り
+등갑병 대장 투구|Rattan captain helmet|藤甲兵队长头盔|藤甲兵の隊長の兜
+흰 겉옷 기사|White knight|白袍骑士|白い騎士
+흰 겉옷|White surcoat|白罩袍|白いサーコート
+사슬 무늬와 선|Mail pattern, lines|锁纹和线|鎖模様と線
+사슬 장갑|Mail gloves|锁甲手套|鎖の手袋
+가죽 끈|Leather cord|皮绳|革ひも
+사슬 신발|Mail shoes|锁甲鞋|鎖の靴
+흰 겉옷 기사 투구|White knight helmet|白袍骑士头盔|白い騎士の兜
+빨강 노랑 병사|Two-colour soldier|红黄士兵|赤黄の兵士
+빨강 겉옷|Red surcoat|红罩袍|赤いサーコート
+노랑 겉옷|Yellow surcoat|黄罩袍|黄色いサーコート
+사슬 두건|Mail hood|锁甲头巾|鎖頭巾
+사슬 무늬|Mail pattern|锁纹|鎖模様
+얼굴 테|Face rim|面部边框|顔の縁
+빨강 노랑 병사 투구|Two-colour soldier helmet|红黄士兵头盔|赤黄の兵士の兜
+노르만 병사|Norman soldier|诺曼士兵|ノルマン兵
+노르만 병사 투구|Norman soldier helmet|诺曼士兵头盔|ノルマン兵の兜
+누비 갑옷 보병|Gambeson soldier|棉甲步兵|ギャンベソン兵
+누비 천|Quilted cloth|绗缝布|刺し子
+바느질 선|Stitching|缝线|縫い目
+쇠 어깨판|Metal shoulders|铁肩甲|鉄の肩当て
+누비 천과 버클|Quilting and buckles|绗缝布和扣|刺し子とバックル
+장화 목|Boot tops|靴筒|長靴の筒
+투구와 두건|Helmet and hood|头盔和头巾|兜と頭巾
+턱끈|Chin strap|下巴带|あごひも
+누비 갑옷 보병 투구|Gambeson soldier helmet|棉甲步兵头盔|ギャンベソン兵の兜
+브리건딘 병사|Brigandine soldier|布面甲士兵|ブリガンダイン兵
+파랑 기사|Blue knight|蓝袍骑士|青い騎士
+파랑 겉옷|Blue surcoat|蓝罩袍|青いサーコート
+사슬과 어두운 선|Mail and dark lines|锁甲和深色线|鎖と暗い線
+쇠|Metal|铁甲|鉄
+짙은 쇠|Dark metal|深色铁|濃い鉄
+쇠 장갑|Metal gloves|铁手套|鉄の手袋
+쇠 신발|Metal shoes|铁鞋|鉄の靴
+파랑 기사 투구|Blue knight helmet|蓝袍骑士头盔|青い騎士の兜
+고딕 판금|Gothic plate|哥特板甲|ゴシック板金
+판금|Plate|板甲|板金
+검은 속옷|Black undergarment|黑内衣|黒い下着
+고딕 판금 투구|Gothic plate helmet|哥特板甲头盔|ゴシック板金の兜
+밀라노 판금|Milanese plate|米兰板甲|ミラノ板金
+밀라노 판금 투구|Milanese plate helmet|米兰板甲头盔|ミラノ板金の兜
+붉은 십자 기사|Red cross knight|红十字骑士|赤十字の騎士
+십자와 줄|Cross and stripes|十字和条纹|十字と線
+사슬과 쇠|Mail and metal|锁甲和铁|鎖と鉄
+붉은 십자 기사 투구|Red cross knight helmet|红十字骑士头盔|赤十字の騎士の兜
+검은 망토 기사|Black cloak knight|黑袍骑士|黒衣の騎士
+가장자리|Edges|边缘|縁
+천 두건|Cloth hood|布头巾|布の頭巾
+검은 망토 기사 투구|Black cloak knight helmet|黑袍骑士头盔|黒衣の騎士の兜
+검은 십자 기사|Black cross knight|黑十字骑士|黒十字の騎士
+검은 십자 기사 투구|Black cross knight helmet|黑十字骑士头盔|黒十字の騎士の兜
+십자군 종자|Squire|侍从|従者
+십자군 종자 두건|Squire hood|侍从头巾|従者の頭巾
+녹색 외투 전사|Green coat warrior|绿袍战士|緑衣の戦士
+외투|Overcoat|外套|外套
+갑옷 속|Under armour|甲内衬|鎧の内側
+작은 쇠판|Small plates|小铁片|小札
+허리천|Waist cloth|腰布|腰布
+터번|Turban|缠头巾|ターバン
+천 주름|Cloth folds|布褶|布のひだ
+가운데 쇠 투구|Metal cap|中央铁盔|中央の鉄兜
+녹색 외투 전사 투구|Green coat warrior helmet|绿袍战士头盔|緑衣の戦士の兜
+노란 외투 호위병|Yellow coat guard|黄袍护卫|黄衣の護衛
+붉은 띠|Red sash|红带|赤い帯
+흰 목도리|White scarf|白围巾|白い襟巻き
+무늬와 선|Pattern and lines|花纹和线|模様と線
+붉은 허리천|Red waist cloth|红腰布|赤い腰布
+붉은 모자|Red cap|红帽|赤い帽子
+노란 외투 호위병 터번|Yellow coat guard turban|黄袍护卫头巾帽|黄衣の護衛のターバン
+남색 누비 전사|Navy quilt warrior|藏青棉甲战士|紺の刺し子戦士
+소매 끝과 고리|Cuffs and rings|袖口和环|袖口と輪
+남색 누비 전사 투구|Navy quilt warrior helmet|藏青棉甲战士头盔|紺の刺し子戦士の兜
+붉은 외투 지휘관|Red coat commander|红袍指挥官|赤衣の指揮官
+작은 금판|Small gold plates|小金片|小さな金板
+사슬 드림과 선|Mail drape, lines|锁甲垂帘和线|鎖のしころと線
+붉은 외투 지휘관 투구|Red coat commander helmet|红袍指挥官头盔|赤衣の指揮官の兜
+남색 사무라이|Navy samurai|藏青武士|紺の侍
+어두운 선과 가죽|Dark lines, leather|深色线和皮革|暗い線と革
+쇠판|Metal plates|铁片|鉄板
+정강이받이와 신발|Shin guards, shoes|护胫和鞋|すね当てと靴
+짚신 바닥|Straw soles|草鞋底|わらじの底
+남색 사무라이 투구|Navy samurai helmet|藏青武士头盔|紺の侍の兜
+검은 사무라이|Black samurai|黑甲武士|黒の侍
+검은 사무라이 투구|Black samurai helmet|黑甲武士头盔|黒の侍の兜
+초록 사무라이|Green samurai|绿甲武士|緑の侍
+평상복 사무라이|Kimono samurai|和服武士|着物の侍
+기모노|Kimono|和服|着物
+기모노 선과 안쪽|Kimono lines, lining|和服线和内里|着物の線と裏
+속깃|Inner collar|内领|半襟
+하카마|Hakama|袴|袴
+옆트임 속 옷|Side slit lining|侧衩内衣|脇あきの中着
+나무 바닥|Wooden soles|木底|木の底
+버선 선|Sock lines|布袜线|足袋の線
+붉은 두정갑|Red Joseon armour|朝鲜红甲|朝鮮の赤い鎧
+허리띠와 소매 안|Belt and cuffs|腰带和袖里|帯と袖の内側
+못과 쇠 장식|Studs, metal trim|铆钉和铁饰|鋲と金具
+겉옷 자락|Coat skirt|外袍下摆|上衣のすそ
+못|Studs|铆钉|鋲
+드림과 상모|Neck guard, plume|护颈和缨|しころと房
+붉은 두정갑 투구|Red Joseon armour helmet|朝鲜红甲头盔|朝鮮の赤い鎧の兜
+남색 두정갑|Navy Joseon armour|朝鲜蓝甲|朝鮮の紺の鎧
+못과 팔 가리개|Studs, arm guards|铆钉和护臂|鋲と腕当て
+조선 미늘 갑옷|Joseon lamellar|朝鲜札甲|朝鮮の小札鎧
+속옷과 허리띠|Undergarment, belt|内衣和腰带|下着と帯
+쇠판 바탕|Plate base|铁片底|鉄板の下地
+끈과 테두리|Cords and trim|绳和边|ひもと縁
+주름치마|Pleated skirt|百褶裙|ひだスカート
+쇠판 바탕과 바지|Plate base, pants|铁片底和裤|鉄板の下地とパンツ
+상모와 끈|Plume and cords|缨和绳|房とひも
+쇠 장식과 쇠판|Metal trim, plates|铁饰和铁片|金具と鉄板
+조선 미늘 갑옷 투구|Joseon lamellar helmet|朝鲜札甲头盔|朝鮮の小札鎧の兜
+푸른 철릭|Blue cheollik|蓝色帖里|青いチョルリク
+철릭|Cheollik|帖里|チョルリク
+선과 고름|Lines and ties|线和衣带|線と結びひも
+실띠|Cord belt|丝绦|組ひも帯
+철릭 치마|Cheollik skirt|帖里裙|チョルリクのすそ
+주름 선과 바지|Pleats and pants|褶线和裤|ひだの線とパンツ
+전립|Felt hat|毡帽|戦笠
+상모와 테두리|Plume and trim|缨和边|房と縁
+구슬과 금띠|Beads, gold band|珠和金带|玉と金帯
+푸른 철릭 전립|Blue cheollik felt hat|蓝色帖里毡帽|青いチョルリクの戦笠
+남색 닌자|Navy ninja|藏青忍者|紺の忍者
+허리띠와 선|Belt and lines|腰带和线|帯と線
+손등 가리개 끈|Hand guard cords|护手绳|手甲のひも
+각반과 버선|Leg wraps, socks|绑腿和布袜|脚絆と足袋
+감은 선|Wrap lines|缠绕线|巻き線
+눈 테와 주름|Eye rim, folds|眼框和褶|目元の縁とひだ
+남색 닌자 두건|Navy ninja hood|藏青忍者头巾|紺の忍者の頭巾
+검은 닌자|Black ninja|黑忍者|黒の忍者
+조끼와 사슬 무늬|Vest, mail pattern|背心和锁纹|ベストと鎖模様
+사슬 옷 바탕과 선|Mail base, lines|锁衣底和线|鎖着の下地と線
+가죽 어깨판과 끈|Leather shoulders|皮肩甲和绳|革の肩当てとひも
+허리띠와 팔 끈|Belt, arm cords|腰带和臂绳|帯と腕のひも
+선과 못|Lines and studs|线和铆钉|線と鋲
+검은 닌자 머리띠|Black ninja headband|黑忍者头带|黒の忍者の鉢巻き
+보라 쿠노이치|Purple kunoichi|紫色女忍者|紫のくノ一
+겹옷|Wrap top|交领衣|重ね着
+망사와 속옷|Mesh, underwear|网纱和内衣|網と下着
+손등 가리개|Hand guards|护手|手甲
+치마 자락|Skirt hem|裙摆|スカートのすそ
+망사와 속바지|Mesh, shorts|网纱和短裤|網と短パン
+각반|Leg wraps|绑腿|脚絆
+버선과 선|Socks and lines|布袜和线|足袋と線
+붉은 띠 쿠노이치|Red sash kunoichi|红带女忍者|赤帯のくノ一
+치마의 띠|Skirt sash|裙带|スカートの帯
+국왕|King|国王|国王
+망토 안과 깃|Cape lining, crest|披风内里和缨|マント裏と飾り
+흰 털|White fur|白毛皮|白い毛皮
+옷자락|Coat tails|衣摆|すそ
+왕관|Crown|王冠|王冠
+빨간 보석|Red gem|红宝石|赤い宝石
+청록 보석|Teal gem|青色宝石|青緑の宝石
+국왕 왕관|King crown|国王王冠|国王の王冠
+왕비|Queen|王后|王妃
+드레스|Dress|礼裙|ドレス
+어깨 망토|Shoulder cape|短披肩|肩マント
+드레스 치마|Dress skirt|礼裙裙摆|ドレスのスカート
+작은 왕관|Small crown|小王冠|小さな王冠
+왕비 왕관|Queen crown|王后王冠|王妃の王冠
+공주|Princess|公主|姫
+드레스 몸판|Bodice|礼裙上身|ドレスの身頃
+리본과 깃|Ribbon and collar|丝带和衣领|リボンと襟
+볼록 소매|Puff sleeves|泡泡袖|パフスリーブ
+브로치 테|Brooch rim|胸针边|ブローチの縁
+치마 선|Skirt lines|裙线|スカートの線
+겉자락|Overskirt|外裙摆|オーバースカート
+티아라|Tiara|小头冠|ティアラ
+하트 보석|Heart gem|心形宝石|ハートの宝石
+공주 티아라|Princess tiara|公主头冠|姫のティアラ
+왕자|Prince|王子|王子
+예복|Formal wear|礼服|礼服
+파란 천과 망토|Blue cloth, cape|蓝布和披风|青い布とマント
+바지와 옷자락|Pants and tails|裤子和衣摆|パンツとすそ
+파란 선|Blue lines|蓝线|青い線
+금 머리띠|Gold circlet|金发箍|金の額飾り
+왕자 머리띠|Prince headband|王子头带|王子の鉢巻き
+돌창|Stone spear|石矛|石槍
+로마 투창|Roman javelin|罗马标枪|ローマの投げ槍
+로마 사각방패|Roman shield|罗马方盾|ローマの大盾
+돌날|Stone blade|石刃|石の刃
 ";
     }
 }

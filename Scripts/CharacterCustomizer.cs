@@ -70,14 +70,14 @@ namespace SDCharacterBuilder
         /// <summary>One build slider. Male characters start from another build with the slider in the middle.</summary>
         public class BodySlider
         {
-            public string label, key; public float male;
-            public BodySlider(string l, string k, float m) { label = l; key = k; male = m; }
+            public string label, key; public float male, min;
+            public BodySlider(string l, string k, float m, float least = -1) { label = l; key = k; male = m; min = least; }
         }
 
         public static readonly BodySlider[] BodySliders =
         {
             new BodySlider("어깨 너비", "Body_Shoulders", 0.6f), new BodySlider("가슴 볼륨", "Body_Chest", -0.8f), new BodySlider("허리 너비", "Body_Waist", 0.6f),
-            new BodySlider("골반 너비", "Body_Hips", -0.7f), new BodySlider("발목 바깥 각도", "Body_Ankles", 0.7f),
+            new BodySlider("골반 너비", "Body_Hips", -0.7f), new BodySlider("발목 바깥 각도", "Body_Ankles", 0.7f), new BodySlider("근육량", "Body_Muscle", 0, 0),
         };
 
         static ShapePair[] WarpsOf(SlotId slot) => slot == SlotId.Eyes ? EyeWarps : slot == SlotId.EyeBrow ? BrowWarps : new ShapePair[0];
@@ -225,6 +225,7 @@ namespace SDCharacterBuilder
             {
                 torso = s;
                 torsoShape = ShapeOf(s);
+                torsoShape.MapMuscles();
                 break;
             }
             if (!TryGetComponent(out swing)) swing = gameObject.AddComponent<HairSwing>();
@@ -374,10 +375,10 @@ namespace SDCharacterBuilder
 
         public float GetBody(string key) => shapes.TryGetValue(key, out var v) ? v : 0f;
 
-        /// <summary>-1 to 1, 0 is the usual build of the chosen sex.</summary>
+        /// <summary>-1 to 1, 0 is the usual build of the chosen sex. Muscles start at 0.</summary>
         public void SetBody(string key, float value)
         {
-            shapes[key] = Mathf.Clamp(value, -1f, 1f);
+            shapes[key] = Mathf.Clamp(value, Array.Find(BodySliders, s => s.key == key)?.min ?? -1f, 1f);
             ApplyBody();
         }
 
@@ -454,6 +455,9 @@ namespace SDCharacterBuilder
                 var inside = new bool[pair.fitted.VertexCount];
                 if (hem > 0) for (int i = 0; i < inside.Length; i++) inside[i] = pair.fitted.RestPoint(i).y > hem;
                 pair.fitted.Hide(inside);
+                // Faces that cross the hem stay, their upper ends go in.
+                pair.fitted.PullIn(inside, 0.014f);
+                pair.fitted.Apply(CurrentBuild());
             }
             int shoes = GetEquipped(SlotId.Shoes);
             float shaft = shoes < 0 ? 0 : catalog.Find(SlotId.Shoes).modules[shoes].hideBelow;
@@ -470,6 +474,13 @@ namespace SDCharacterBuilder
             var build = CurrentBuild();
             torsoShape.Apply(build);
             foreach (var e in equipped.Values) e.fitted?.Apply(build);
+            // Without muscles there is no picture at all: a merged character then needs no draw call of its own for the skin.
+            foreach (var m in torso.sharedMaterials)
+                if (m && m.name == Skin)
+                {
+                    m.SetTexture("_BaseMap", build.muscle > 0 ? catalog.muscleShade : null);
+                    m.SetFloat("_MapStrength", build.muscle > 0 ? build.muscle : 1);
+                }
         }
 
         BodyShape.Settings CurrentBuild()
@@ -478,7 +489,7 @@ namespace SDCharacterBuilder
             return new BodyShape.Settings
             {
                 shoulders = BodyValue("Body_Shoulders") * ShoulderStep, chest = chest * (chest < 0 ? 0.32f : 0.022f),
-                waist = BodyValue("Body_Waist") * 0.14f, hips = BodyValue("Body_Hips") * 0.16f
+                waist = BodyValue("Body_Waist") * 0.14f, hips = BodyValue("Body_Hips") * 0.16f, muscle = Mathf.Clamp01(BodyValue("Body_Muscle"))
             };
         }
 
@@ -722,7 +733,7 @@ namespace SDCharacterBuilder
             bool room = hat != null && hat.room.side > 0;       // a closed helmet cuts all hair to its room, other hats tuck the loose hair in
             var rim = hat == null || room ? null : RimOf(hat);
             bool deep = hat != null && hat.earRoom.side > 0;    // comes down over the ears, so tied hair is tucked in too
-            var lips = deep ? LipsOf(hat, rim) : null;
+            var lips = deep && !room ? LipsOf(hat, rim) : null;
             foreach (var e in equipped)
             {
                 if (!IsNearHat(e.Key) || (changed != SlotId.Hat && changed != e.Key)) continue;

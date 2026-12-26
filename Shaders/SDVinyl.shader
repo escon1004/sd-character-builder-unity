@@ -6,6 +6,7 @@ Shader "SD Character Builder/Vinyl"
     {
         [MainColor] _BaseColor ("Color", Color) = (1,1,1,1)
         [MainTexture] _BaseMap ("Texture", 2D) = "white" {}
+        _MapStrength ("Texture Strength", Range(0,1)) = 1
         [Enum(Cloth,0,Skin,1,Hair,2,Glossy,3,EyeWhite,4,Iris,5)] _Kind ("Made of", Float) = 0
         [Toggle] _Unlit ("Unlit", Float) = 0
         [Toggle] _VertexColor ("Color from the mesh (merged characters)", Float) = 0
@@ -37,6 +38,7 @@ Shader "SD Character Builder/Vinyl"
         CBUFFER_START(UnityPerMaterial)
             float4 _BaseMap_ST;
             half4 _BaseColor;
+            half _MapStrength;
             float4x4 _HeadBox;      // from the world into the volume, 0 to 1
             half _Kind, _Unlit, _VertexColor, _Baked, _Contact;
             float _SrcBlend, _DstBlend, _ZWrite, _Cull, _Stencil, _StencilComp, _StencilPass, _Nearer;
@@ -104,6 +106,7 @@ Shader "SD Character Builder/Vinyl"
                 half4 c = half4(i.tint.rgb, _BaseColor.a);
                 half kind = i.box.w;
                 half4 map = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, i.uv);
+                map.rgb = lerp(1, map.rgb, _MapStrength);
                 half shade = i.at.w;
                 if (_Contact > 0.5)
                 {

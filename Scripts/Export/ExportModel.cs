@@ -147,7 +147,8 @@ namespace SDCharacterBuilder.Export
         {
             Color c = m.GetColor("_BaseColor");
             var tex = m.GetTexture("_BaseMap");
-            string key = m.name + c + (tex ? tex.name : "");
+            float strength = m.HasProperty("_MapStrength") ? m.GetFloat("_MapStrength") : 1;
+            string key = m.name + c + (tex ? tex.name + strength : "");
             int found = materials.FindIndex(x => x.key == key);
             if (found >= 0) return found;
             string label = m.name;
@@ -155,13 +156,13 @@ namespace SDCharacterBuilder.Export
             materials.Add(new Mat
             {
                 key = key, name = label, unlit = m.GetFloat("_Unlit") > 0.5f, clear = m.renderQueue >= 3000,
-                png = tex ? Png(tex, c) : null, color = tex ? Color.white : c
+                png = tex ? Png(tex, c, strength) : null, color = tex ? Color.white : c
             });
             return materials.Count - 1;
         }
 
         // Copies through a render texture, so the source need not be readable. The tint goes into the picture.
-        static byte[] Png(Texture tex, Color tint)
+        static byte[] Png(Texture tex, Color tint, float strength)
         {
             var rt = RenderTexture.GetTemporary(tex.width, tex.height, 0, RenderTextureFormat.ARGB32, RenderTextureReadWrite.sRGB);
             var old = RenderTexture.active;
@@ -171,10 +172,10 @@ namespace SDCharacterBuilder.Export
             t.ReadPixels(new Rect(0, 0, tex.width, tex.height), 0, 0);
             RenderTexture.active = old;
             RenderTexture.ReleaseTemporary(rt);
-            if (tint != Color.white)
+            if (tint != Color.white || strength < 1)
             {
                 var px = t.GetPixels();
-                for (int i = 0; i < px.Length; i++) px[i] *= tint;
+                for (int i = 0; i < px.Length; i++) px[i] = new Color(Mathf.Lerp(1, px[i].r, strength), Mathf.Lerp(1, px[i].g, strength), Mathf.Lerp(1, px[i].b, strength), px[i].a) * tint;
                 t.SetPixels(px);
             }
             t.Apply();

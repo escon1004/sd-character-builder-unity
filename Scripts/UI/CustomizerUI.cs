@@ -15,7 +15,7 @@ namespace SDCharacterBuilder
         }
 
         /// <summary>The number of this tool, shown at the bottom left. Keep it the same as on the store page.</summary>
-        public const string Version = "0.2.2";
+        public const string Version = "0.2.3";
 
         const string SaveTab = "저장", FightTab = "전투";
         const float TailYaw = 125f;        // tails are hidden behind the body from the front
@@ -54,7 +54,7 @@ namespace SDCharacterBuilder
 
         static readonly Dictionary<string, string> ChannelLabels = new Dictionary<string, string>
         {
-            {"Face","피부"},{"Swimsuit","기본 의상"},{"Hair","머리카락"},{"HairTie","머리끈"},{"EyeBrowAndlash","속눈썹"},{"EyeBrow","눈썹"},
+            {"Face","피부"},{"Swimsuit","기본 의상"},{"Hair","머리카락"},{"HairTie","머리끈"},{"EyeBrowAndlash","속눈썹"},{"EyeBrow","눈썹"},{"EyelidLine","눈꺼풀 선"},
             {"Sclera","흰자"},{CharacterCustomizer.Mustache,"콧수염"},{CharacterCustomizer.Beard,"턱수염"},{"BeardTie","수염 끈"},{"Blush","홍조"},{"Horn","뿔"},{"HornAccent","뿔 포인트"},{"MechLight","기계 밝은 부분"},{"MechDark","기계 어두운 부분"},
             {"MechLamp","램프"},{"EarFur","귀 털"},{"EarInner","귀 안쪽"},{"EarAccent","귀 포인트"},{"WingMain","날개"},{"WingSub","날개 보조"},
             {"WingLine","날개 선"},{"WingMembrane","날개 막"},{"WingAccent","날개 포인트"},{"TailMain","꼬리"},{"TailSub","꼬리 보조"},{"TailAccent","꼬리 포인트"},
@@ -315,7 +315,7 @@ namespace SDCharacterBuilder
             if (tab.slots.Length == 0)
             {
                 Title("체형");
-                foreach (var b in CharacterCustomizer.BodySliders) Slider(b.label, -1, 1, character.GetBody(b.key), x => character.SetBody(b.key, x));
+                foreach (var b in CharacterCustomizer.BodySliders) Slider(b.label, b.min, 1, character.GetBody(b.key), x => character.SetBody(b.key, x));
                 Spawn(buttonTemplate, content, "체형 되돌리기").onClick.AddListener(character.ClearBody);
                 Title("자세");
                 Slider("목 길이", 0, 1, character.Neck, x => character.Neck = x);

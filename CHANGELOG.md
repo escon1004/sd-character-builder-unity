@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3]
+
+- 76 period outfits with 57 helmets and hats: Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea and royalty.
+- New gear: Roman shield, Roman javelin, stone spear.
+- Muscle slider, full beard, grey iris, eyelid line color.
+- Fixed a crash with helmets that cover hair and ears.
+
 ## [0.2.2]
 
 - New clothes: fatigue jacket and pants, fatigues with a ballistic vest, qipao.
