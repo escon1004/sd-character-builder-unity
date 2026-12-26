@@ -10,9 +10,7 @@
 
 ## 视频
 
-[![SD Character Builder](Documentation~/images/video.webp)](https://youtu.be/KPIo9FDHXi4)
-
-点击图片即可在 YouTube 上观看(1 分钟)。
+https://github.com/user-attachments/assets/4a74d999-c7e1-43a3-81fc-a583f8a69865
 
 ## 功能
 

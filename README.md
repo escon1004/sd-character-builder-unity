@@ -10,9 +10,7 @@ A free chibi (super deformed) character maker for Unity 6. Mix parts, change col
 
 ## Video
 
-[![SD Character Builder](Documentation~/images/video.webp)](https://youtu.be/KPIo9FDHXi4)
-
-Click the picture to watch it on YouTube (1 minute).
+https://github.com/user-attachments/assets/4a74d999-c7e1-43a3-81fc-a583f8a69865
 
 ## Features
 

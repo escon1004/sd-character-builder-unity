@@ -10,9 +10,7 @@ Unity 6 用の無料 SD(ちび)キャラクター作成ツールです。パー�
 
 ## 動画
 
-[![SD Character Builder](Documentation~/images/video.webp)](https://youtu.be/KPIo9FDHXi4)
-
-画像をクリックすると YouTube で見られます(1 分)。
+https://github.com/user-attachments/assets/4a74d999-c7e1-43a3-81fc-a583f8a69865
 
 ## 機能
 

@@ -10,9 +10,7 @@ Unity 6용 무료 SD(치비) 캐릭터 제작 툴입니다. 파츠를 섞고, �
 
 ## 영상
 
-[![SD Character Builder](Documentation~/images/video.webp)](https://youtu.be/KPIo9FDHXi4)
-
-그림을 누르면 유튜브에서 볼 수 있습니다(1분).
+https://github.com/user-attachments/assets/4a74d999-c7e1-43a3-81fc-a583f8a69865
 
 ## 기능
 
