@@ -62,6 +62,48 @@ namespace SDCharacterBuilder
             mesh.uv = uv;
         }
 
+        // Where worn-out clothes tear: middle, half size, side (0 front, 1 back, 2 top of the arms). The same list is in SDWorn.hlsl.
+        static readonly (float x, float y, float w, float h, int side)[] Tears =
+        {
+            (0.058f, 0.235f, 0.034f, 0.022f, 0), (-0.064f, 0.318f, 0.028f, 0.013f, 0), (-0.056f, 0.165f, 0.030f, 0.016f, 0), (0.066f, 0.130f, 0.020f, 0.010f, 0),
+            (0.062f, 0.500f, 0.034f, 0.016f, 0), (-0.105f, 0.030f, 0.030f, 0.018f, 2), (0.185f, 0.030f, 0.032f, 0.015f, 2), (-0.215f, 0.030f, 0.026f, 0.013f, 2),
+            (-0.045f, 0.565f, 0.036f, 0.014f, 1), (0.060f, 0.285f, 0.030f, 0.014f, 1), (-0.060f, 0.200f, 0.028f, 0.015f, 1), (0.040f, 0.490f, 0.026f, 0.011f, 1),
+            (-0.160f, 0.600f, 0.026f, 0.012f, 1),
+        };
+        const float Sleeve = 0.105f, Frayed = 0.055f;
+        static bool OnArm(Vector3 p) => Mathf.Abs(p.x) > Sleeve && p.y > 0.52f;
+
+        /// <summary>Ends of a garment in the modelled pose: how low it reaches, and how far out its sleeves (0 = none).</summary>
+        public (float low, float sleeve) Ends()
+        {
+            float low = float.MaxValue, sleeve = 0;
+            foreach (var p in rest)
+                if (OnArm(p)) sleeve = Mathf.Max(sleeve, Mathf.Abs(p.x)); else low = Mathf.Min(low, p.y);
+            return (low, sleeve < Sleeve + 0.02f ? 0 : sleeve);
+        }
+
+        /// <summary>Writes into the mesh where the cloth lies on the body, for SDWorn.hlsl. Without tears it only gets dirty.</summary>
+        public void MarkCloth(bool tears)
+        {
+            var (low, sleeve) = Ends();
+            var at = new List<Vector4>(rest.Length);
+            foreach (var p in rest) at.Add(new Vector4(p.x, p.y, p.z, !tears ? 10 : !OnArm(p) ? p.y - low : sleeve > 0 ? sleeve - Mathf.Abs(p.x) : 1));
+            mesh.SetUVs(3, at);
+        }
+
+        /// <summary>True where a hole or frayed hem of worn-out clothes may show this place of the skin.</summary>
+        public static bool Bared(Vector3 p, (float low, float sleeve) ends)
+        {
+            const float more = 0.022f;
+            if (OnArm(p) ? ends.sleeve > 0 && Mathf.Abs(p.x) > ends.sleeve - Frayed : p.y < ends.low + Frayed + 0.01f) return true;
+            foreach (var t in Tears)
+            {
+                if (t.side == 0 ? p.z < Middle - 0.01f || OnArm(p) : t.side == 1 ? p.z > Middle + 0.01f : p.y < 0.59f) continue;
+                if (Mathf.Abs(p.x - t.x) < t.w + more && Mathf.Abs((t.side == 2 ? p.z : p.y) - t.y) < t.h + t.w * 0.5f + more) return true;
+            }
+            return false;
+        }
+
         bool[] sunk;
 
         /// <summary>Skin under the basic clothes goes in a little, so that it stays under their edge when arms and legs move.</summary>

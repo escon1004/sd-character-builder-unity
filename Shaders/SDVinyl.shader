@@ -10,6 +10,8 @@ Shader "SD Character Builder/Vinyl"
         [Enum(Cloth,0,Skin,1,Hair,2,Glossy,3,EyeWhite,4,Iris,5)] _Kind ("Made of", Float) = 0
         [Toggle] _Unlit ("Unlit", Float) = 0
         [Toggle] _VertexColor ("Color from the mesh (merged characters)", Float) = 0
+        [Toggle(_WORN)] _Wear ("Worn-out clothes", Float) = 0
+        _Worn ("How worn", Range(0,1)) = 0
         // Merged characters: UV x = kind, y = how much of the light hair and chin take away.
         [Toggle] _Baked ("Kind and contact shade from the mesh", Float) = 0
         // Others look it up in a small volume around the head, made by VinylLook.cs.
@@ -32,6 +34,7 @@ Shader "SD Character Builder/Vinyl"
         #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
         #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
         #include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Color.hlsl"
+        #include "SDWorn.hlsl"
         TEXTURE2D(_BaseMap); SAMPLER(sampler_BaseMap);
         TEXTURE3D(_ContactMap); SAMPLER(sampler_ContactMap);
         float4 _SDLightOverride; // xyz direction, w = 1 when used (thumbnails)
@@ -40,10 +43,14 @@ Shader "SD Character Builder/Vinyl"
             half4 _BaseColor;
             half _MapStrength;
             float4x4 _HeadBox;      // from the world into the volume, 0 to 1
-            half _Kind, _Unlit, _VertexColor, _Baked, _Contact;
+            half _Kind, _Unlit, _VertexColor, _Baked, _Contact, _Wear, _Worn;
             float _SrcBlend, _DstBlend, _ZWrite, _Cull, _Stencil, _StencilComp, _StencilPass, _Nearer;
         CBUFFER_END
-        struct A { float4 p : POSITION; float3 n : NORMAL; float2 uv : TEXCOORD0; half4 color : COLOR; UNITY_VERTEX_INPUT_INSTANCE_ID };
+        struct A { float4 p : POSITION; float3 n : NORMAL; float2 uv : TEXCOORD0; half4 color : COLOR;
+            #ifdef _WORN
+            float4 rest : TEXCOORD3;
+            #endif
+            UNITY_VERTEX_INPUT_INSTANCE_ID };
         float3 Place(float3 at, out float3 world)
         {
             world = TransformObjectToWorld(at);
@@ -63,6 +70,7 @@ Shader "SD Character Builder/Vinyl"
             HLSLPROGRAM
             #pragma vertex vert
             #pragma fragment frag
+            #pragma multi_compile_local _ _WORN
             struct V
             {
                 float4 p : SV_POSITION;
@@ -73,6 +81,9 @@ Shader "SD Character Builder/Vinyl"
                 half4 shine : TEXCOORD4;    // strength and tightness of the sheen, rim, glow through the edge of the shade
                 float4 at : TEXCOORD5;      // world position, a = contact shade from the mesh
                 float4 box : TEXCOORD6;     // place in the volume, a = kind
+                #ifdef _WORN
+                float4 rest : TEXCOORD7;
+                #endif
                 UNITY_VERTEX_OUTPUT_STEREO
             };
             V vert (A i)
@@ -81,6 +92,9 @@ Shader "SD Character Builder/Vinyl"
                 o.p = TransformWViewToHClip(Place(i.p.xyz, o.at.xyz));
                 o.n = TransformObjectToWorldNormal(i.n);
                 o.uv = TRANSFORM_TEX(i.uv, _BaseMap);
+                #ifdef _WORN
+                o.rest = i.rest;
+                #endif
                 half3 c = i.color.rgb;
                 #ifndef UNITY_COLORSPACE_GAMMA
                 c = SRGBToLinear(c);
@@ -103,6 +117,11 @@ Shader "SD Character Builder/Vinyl"
             }
             half4 frag (V i, bool front : SV_IsFrontFace) : SV_Target
             {
+                #ifdef _WORN
+                half3 worn = SDWorn(i.rest, i.tint.rgb, _Worn);
+                i.deep.rgb *= worn / max(i.tint.rgb, 0.02);
+                i.tint.rgb = worn;
+                #endif
                 half4 c = half4(i.tint.rgb, _BaseColor.a);
                 half kind = i.box.w;
                 half4 map = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, i.uv);
@@ -156,8 +175,23 @@ Shader "SD Character Builder/Vinyl"
             HLSLPROGRAM
             #pragma vertex vert
             #pragma fragment frag
-            float4 vert (A i) : SV_POSITION { UNITY_SETUP_INSTANCE_ID(i); float3 w; return TransformWViewToHClip(Place(i.p.xyz, w)); }
-            half4 frag (float4 p : SV_POSITION) : SV_Target { return p.z; }
+            #pragma multi_compile_local _ _WORN
+            struct V { float4 p : SV_POSITION; float4 rest : TEXCOORD0; };
+            V vert (A i)
+            {
+                V o; UNITY_SETUP_INSTANCE_ID(i); float3 w; o.p = TransformWViewToHClip(Place(i.p.xyz, w)); o.rest = 99;
+                #ifdef _WORN
+                o.rest = i.rest;
+                #endif
+                return o;
+            }
+            half4 frag (V i) : SV_Target
+            {
+                #ifdef _WORN
+                SDWorn(i.rest, 0, _Worn);
+                #endif
+                return i.p.z;
+            }
             ENDHLSL
         }
         Pass
@@ -169,9 +203,20 @@ Shader "SD Character Builder/Vinyl"
             HLSLPROGRAM
             #pragma vertex vert
             #pragma fragment frag
-            struct V { float4 p : SV_POSITION; float3 n : TEXCOORD0; };
-            V vert (A i) { V o; UNITY_SETUP_INSTANCE_ID(i); float3 w; o.p = TransformWViewToHClip(Place(i.p.xyz, w)); o.n = TransformObjectToWorldNormal(i.n); return o; }
-            half4 frag (V i) : SV_Target { return half4(normalize(i.n), 0); }
+            #pragma multi_compile_local _ _WORN
+            struct V { float4 p : SV_POSITION; float3 n : TEXCOORD0; float4 rest : TEXCOORD1; };
+            V vert (A i) { V o; UNITY_SETUP_INSTANCE_ID(i); float3 w; o.p = TransformWViewToHClip(Place(i.p.xyz, w)); o.n = TransformObjectToWorldNormal(i.n); o.rest = 99;
+                #ifdef _WORN
+                o.rest = i.rest;
+                #endif
+                return o; }
+            half4 frag (V i) : SV_Target
+            {
+                #ifdef _WORN
+                SDWorn(i.rest, 0, _Worn);
+                #endif
+                return half4(normalize(i.n), 0);
+            }
             ENDHLSL
         }
     }

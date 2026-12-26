@@ -65,7 +65,7 @@ A chat window that cannot open your project folder is not enough for this.
 | Body | Body, Wings, Tail |
 | Outfit | Hat, Top, Bottom, Gloves, Shoes, Default (basic outfit). Modern, fantasy, sci-fi and 76 period outfits (Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea, royalty) |
 | Gear | Left hand, Right hand, Back, Waist: 49 items: swords, axes, hammers, spears, staffs, bows, shields, guns, beam weapons, grenades and work tools, with position, angle and size sliders |
-| Motion | Daily (moving, resting, greetings and feelings, dances, work) and Combat (by weapon): 145 motions to try on the character. A motion that needs a weapon or a tool puts it in the hand while it plays |
+| Motion | Daily (moving, resting, greetings and feelings, dances, work) and Combat (by weapon): 149 motions to try on the character. A motion that needs a weapon or a tool puts it in the hand while it plays |
 
 - Click a picture to wear a part. **None** takes it off.
 - Hair is made of layers: bangs, side hair, back hair, tied hair, loose strands and base hair can be combined.
@@ -75,6 +75,7 @@ A chat window that cannot open your project folder is not enough for this.
 - A hat may hide parts it has no room for. They come back when the hat is taken off.
 - Press a motion to play it and **Stop** to stand still again. Motions are for trying out: FBX, GLB and prefab files contain no motion. The clips are Humanoid clips in `Packages/com.bluestargames.sdcharacterbuilder/Animations`, and you can use them in your own Animator.
 - The **Body** tab has body shape sliders (shoulders, chest, waist, hips, ankles, muscles), neck length and arm position. Clothes follow the body shape.
+- **Make a zombie** in the **Body** tab gives pale skin, dead eyes and torn clothes; **Back to normal** undoes it. **Wear** (Body, Top and Bottom tabs) tears and stains the clothes of any character. The holes are a shader effect: prefabs keep them, FBX and GLB files hold the clothes whole.
 
 ### Buttons below the parts
 
@@ -142,6 +143,8 @@ public class CharacterExample : MonoBehaviour
 | `Neck`, `ArmsDown` | 0 to 1 |
 | `SetExpression(name)` | `""`, `Smile`, `Talk`, `Sad`, `Blink`, `><`, `O_O` |
 | `Look(direction)` | Moves the irises: x -1 to 1 = to the right or left of the character, y -1 to 1 = down or up. Can be called every frame, and works on a merged character too |
+| `MakeZombie()`, `MakeZombie(false)` | Turn the character into a zombie, or back |
+| `Worn` | How worn-out the clothes are, 0 to 1 |
 | `PlayMotion(id)`, `StandStill()` | Play a motion such as `Walk` or `Dance_01`, or stop it. The ids are in `Catalog.motions` |
 | `Randomize()`, `ResetAll()` | Same as the buttons |
 | `TriangleCount` | Triangles drawn now |

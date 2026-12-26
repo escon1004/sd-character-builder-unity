@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.4]
+
+- Zombies: one button for pale skin, dead eyes and torn clothes, and four zombie motions.
+- Wear slider: ragged hems, holes and dirt on any top, bottom and shoes.
+
 ## [0.2.3]
 
 - 76 period outfits with 57 helmets and hats: Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea and royalty.

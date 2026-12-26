@@ -125,6 +125,8 @@ namespace SDCharacterBuilder
             readonly Shader shader;
             readonly List<Vector3> points = new List<Vector3>(), normals = new List<Vector3>();
             readonly List<Vector2> uv = new List<Vector2>();
+            readonly List<Vector4> cloth = new List<Vector4>();      // for worn-out clothes, see SDWorn.hlsl
+            float worn;
             readonly List<Color32> colors = new List<Color32>();
             readonly List<BoneWeight> weights = new List<BoneWeight>();
             readonly List<(Transform bone, Matrix4x4 bind)> bones = new List<(Transform, Matrix4x4)>();
@@ -148,6 +150,7 @@ namespace SDCharacterBuilder
                 var v = mesh.vertices; var no = mesh.normals; var t = mesh.uv;
                 if (no.Length != n) no = new Vector3[n];
                 if (t.Length != n) t = new Vector2[n];
+                var lies = new List<Vector4>(); mesh.GetUVs(3, lies);
 
                 var faces = new List<(string name, float weight, Vector3[] move, Vector3[] turn)>();
                 for (int s = 0; s < mesh.blendShapeCount; s++)
@@ -199,6 +202,8 @@ namespace SDCharacterBuilder
                     var m = ms[Mathf.Min(s, ms.Length - 1)];
                     var tex = m.GetTexture("_BaseMap");
                     Color own = m.GetColor("_BaseColor");
+                    bool rag = lies.Count == n && m.IsKeywordEnabled("_WORN");
+                    if (rag) worn = m.GetFloat("_Worn");
                     bool plain = !tex && !IsClear(m) && m.GetFloat("_Stencil") == 0;      // the white of the eye marks where the iris shows
                     string key = plain ? "" : m.name + own + (tex ? tex.name : "");
                     if (!groups.TryGetValue(key, out var g)) groups[key] = g = new Group { material = plain ? null : m };
@@ -234,6 +239,7 @@ namespace SDCharacterBuilder
                         normals.Add(forNormals.MultiplyVector(no[i]).normalized);
                         uv.Add(tex ? t[i] : Made(i));
                         colors.Add(c);
+                        cloth.Add(rag ? lies[i] : new Vector4(0, 0, 0, 99));
                         var w = hasSkin ? src[i] : new BoneWeight { weight0 = 1 };
                         w.boneIndex0 = BoneAt(w.boneIndex0);
                         w.boneIndex1 = w.weight1 > 0 ? BoneAt(w.boneIndex1) : 0;
@@ -267,6 +273,7 @@ namespace SDCharacterBuilder
             {
                 var mesh = new Mesh { name = name, indexFormat = points.Count > 65535 ? IndexFormat.UInt32 : IndexFormat.UInt16 };
                 mesh.SetVertices(points); mesh.SetNormals(normals); mesh.SetColors(colors); mesh.SetUVs(0, uv);
+                if (worn > 0) mesh.SetUVs(3, cloth);
                 if (skin) { mesh.boneWeights = weights.ToArray(); mesh.bindposes = bones.Select(b => b.bind).ToArray(); }
                 var ordered = groups.Values.OrderBy(g => g.material ? g.material.renderQueue : 0).ToList();      // plain colours first
                 mesh.subMeshCount = ordered.Count;
@@ -283,6 +290,13 @@ namespace SDCharacterBuilder
                 owned.Add(mesh);
                 materials = ordered.Select(g =>
                 {
+                    if (!g.material && worn > 0)
+                    {
+                        var rags = new Material(Flat()) { name = FlatName };
+                        rags.SetFloat("_Wear", 1); rags.SetFloat("_Worn", worn); rags.EnableKeyword("_WORN");
+                        owned.Add(rags);
+                        return rags;
+                    }
                     if (!g.material) return Flat();
                     var m = new Material(g.material) { name = g.material.name };
                     if (look) { m.SetFloat("_Baked", m.GetTexture("_BaseMap") ? 0 : 1); m.SetFloat("_Contact", 0); m.SetTexture("_ContactMap", null); }

@@ -15,7 +15,7 @@ namespace SDCharacterBuilder
         }
 
         /// <summary>The number of this tool, shown at the bottom left. Keep it the same as on the store page.</summary>
-        public const string Version = "0.2.3";
+        public const string Version = "0.2.4";
 
         const string SaveTab = "저장", FightTab = "전투";
         const float TailYaw = 125f;        // tails are hidden behind the body from the front
@@ -61,7 +61,7 @@ namespace SDCharacterBuilder
             {"ShoeMain","신발 색1"},{"ShoeSub","신발 색2"},{"ShoeLace","신발 끈색"},
         };
 
-        static readonly string[] SkinColors = { "#FFE9DC", "#FBD9C6", "#F0C2A6", "#DDA27F", "#B97C5A", "#8A573D", "#C9D6F2", "#BFE3C4" };
+        static readonly string[] SkinColors = { "#FFE9DC", "#FBD9C6", "#F0C2A6", "#DDA27F", "#B97C5A", "#8A573D", "#C9D6F2", "#BFE3C4", "#BCCBA9" };
         static readonly string[] HairColors = { "#2B2630", "#6B4433", "#B97A45", "#F7CD63", "#F4EDE4", "#A9B0C2", "#E8587A", "#FF9FC2", "#8E6AD8", "#4C7BE8", "#55C7DE", "#5DBB7A" };
         static readonly string[] AnyColors = { "#FFFFFF", "#9AA0B0", "#2B2A3A", "#E5484D", "#FF8A3D", "#FFC93D", "#5DBB7A", "#3FC1C9", "#4C7BE8", "#8E6AD8", "#FF8FB8", "#7A4B35" };
         const string DemonWhite = "#17101C";
@@ -301,6 +301,7 @@ namespace SDCharacterBuilder
             var hornChannels = Array.IndexOf(tab.slots, SlotId.Horn) >= 0 ? character.ChannelsOf(SlotId.Horn) : shown;
             if (hairTab) { Colors(CharacterCustomizer.Hair); shown.Add(CharacterCustomizer.Hair); }
             if (hornChannels.Contains("Horn")) { Colors("Horn"); shown.Add("Horn"); }
+            if (Array.IndexOf(tab.slots, SlotId.Upper) >= 0 || Array.IndexOf(tab.slots, SlotId.Lower) >= 0) WornSlider();
             foreach (var id in tab.slots) Modules(id);
             if (hornChannels.Contains("HornAccent")) { Colors("HornAccent"); shown.Add("HornAccent"); }
             foreach (var id in tab.slots)
@@ -317,6 +318,10 @@ namespace SDCharacterBuilder
                 Title("체형");
                 foreach (var b in CharacterCustomizer.BodySliders) Slider(b.label, b.min, 1, character.GetBody(b.key), x => character.SetBody(b.key, x));
                 Spawn(buttonTemplate, content, "체형 되돌리기").onClick.AddListener(character.ClearBody);
+                Title("좀비");
+                Spawn(buttonTemplate, content, "좀비로 만들기").onClick.AddListener(() => character.MakeZombie());
+                Spawn(buttonTemplate, content, "원래대로").onClick.AddListener(() => character.MakeZombie(false));
+                WornSlider();
                 Title("자세");
                 Slider("목 길이", 0, 1, character.Neck, x => character.Neck = x);
                 Slider("팔 내리기", 0, 1, character.ArmsDown, x => character.ArmsDown = x);
@@ -507,6 +512,12 @@ namespace SDCharacterBuilder
             raw.enabled = picture;
             b.onClick.AddListener(() => click());
             return b;
+        }
+
+        void WornSlider()
+        {
+            Title("헤진 옷");
+            Slider("헤진 정도", 0, 1, character.Worn, x => character.Worn = x);
         }
 
         void Irises()

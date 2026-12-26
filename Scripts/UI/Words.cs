@@ -781,6 +781,17 @@ GLB로 내보내기|Export as GLB|导出为GLB|GLBで書き出す
 깃|Collar|衣领|襟
 풀비어드|Full beard|络腮胡|フルビアード
 근육량|Muscles|肌肉量|筋肉量
+좀비|Zombie|僵尸|ゾンビ
+좀비로 만들기|Make a zombie|变成僵尸|ゾンビにする
+원래대로|Back to normal|恢复原样|元に戻す
+헤진 옷|Worn-out clothes|破旧衣服|ボロボロの服
+헤진 정도|Wear|破旧程度|ボロボロ具合
+풀린 눈|Dead eyes|呆滞的眼睛|うつろな目
+눈동자 따로 보기|Eyes apart|双眼分离|目の向きのずれ
+좀비 서기|Zombie stand|僵尸站立|ゾンビ立ち
+좀비 걷기|Zombie walk|僵尸行走|ゾンビ歩き
+좀비 할퀴기|Zombie claw|僵尸抓击|ゾンビひっかき
+좀비 달려들기|Zombie lunge|僵尸扑咬|ゾンビ飛びかかり
 눈꺼풀 선|Eyelid crease|双眼皮线|まぶたの線
 스틸 회색|Steel grey|钢灰色|スチールグレー
 원시인 사냥꾼|Stone Age hunter|原始猎人|原始の狩人

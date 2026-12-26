@@ -52,7 +52,7 @@ namespace SDCharacterBuilder
         };
 
         // Move the irises, see Look.
-        static readonly ShapePair[] Gaze = { new ShapePair("눈동자 좌우", "Gaze_X", null), new ShapePair("눈동자 위아래", "Gaze_Y", null) };
+        static readonly ShapePair[] Gaze = { new ShapePair("눈동자 좌우", "Gaze_X", null), new ShapePair("눈동자 위아래", "Gaze_Y", null), new ShapePair("눈동자 따로 보기", "Gaze_Apart", null) };
 
         // These move the part itself along the skin; the file needs no blend shapes for them.
         static readonly ShapePair[] EyeWarps =
@@ -398,7 +398,75 @@ namespace SDCharacterBuilder
             return shape;
         }
 
-        // Skin under clothes is left out, so it can never show through them.
+        // ---------------------------------------------------------------- worn-out clothes
+
+        const string WornKey = "Cloth_Worn";
+        static bool Tears(SlotId slot) => slot == SlotId.Upper || slot == SlotId.Lower;
+
+        /// <summary>0 = new clothes, 1 = rags: frayed hems, tears and dirt on whatever is worn.</summary>
+        public float Worn
+        {
+            get => shapes.TryGetValue(WornKey, out var v) ? v : 0f;
+            set
+            {
+                if (value > 0) shapes[WornKey] = Mathf.Clamp01(value); else shapes.Remove(WornKey);
+                foreach (var e in equipped) WearOut(e.Key, e.Value);
+                HideSkin();
+            }
+        }
+
+        CharacterPreset alive;      // what the character looked like before it became a zombie
+
+        /// <summary>Pale green skin, clouded eyes that look past each other and ragged clothes on the character as it is; false gives it its own face, colours and clothes back.</summary>
+        public void MakeZombie(bool dead = true)
+        {
+            int clouded = catalog.pupils.FindIndex(p => p.id == "dead");
+            var tints = new[] { (Skin, "#BCCBA9"), (EyeWhite, "#E9E6C8"), ("Blush", "#6F6A78") };
+            var moves = new[] { (SlotId.Eyes + "Gaze_Apart", 1f), (SlotId.Eyes + "Gaze_Y", 0.2f) };
+            // Without clothes there is nothing to tear: then a T-shirt and jeans.
+            const string shirt = "Modern_03_Tshirt_Upper", jeans = "Modern_04_Jeans_Lower";
+            var parts = new List<(SlotId, string)> { (SlotId.Eyes, "Eyes_08_Menhera"), (SlotId.Blush, "Blush_03_Band") };
+            bool plain = GetEquipped(SlotId.Upper) < 0 && GetEquipped(SlotId.Lower) < 0;
+            if (dead ? plain : alive != null && (WornId(SlotId.Upper) == shirt || WornId(SlotId.Lower) == jeans)) { parts.Add((SlotId.Upper, shirt)); parts.Add((SlotId.Lower, jeans)); }
+            if (dead && (alive == null || pupil != clouded)) alive = ToPreset();
+            var was = alive ?? new CharacterPreset();
+            foreach (var (channel, hex) in tints)
+                if (ColorUtility.TryParseHtmlString(dead ? hex : "#" + was.colors.Find(c => c.channel == channel)?.color, out var tint)) colors[channel] = tint; else colors.Remove(channel);
+            foreach (var (key, value) in moves)
+            {
+                var old = was.shapes.Find(x => x.key == key);
+                if (dead) shapes[key] = value; else if (old != null) shapes[key] = old.value; else shapes.Remove(key);
+            }
+            foreach (var (slot, id) in parts)
+            {
+                var s = catalog.Find(slot);
+                if (dead) Attach(slot, s.modules.FindIndex(m => m.id == id));
+                else if (WornId(slot) == id) { var old = was.modules.Find(m => m.slot == slot.ToString()); Attach(slot, old == null ? s.DefaultFor(male) : s.modules.FindIndex(m => m.id == old.module)); }
+            }
+            pupil = dead ? clouded : catalog.pupils.FindIndex(p => p.id == was.pupil);
+            Worn = dead ? 0.8f : was.shapes.Find(x => x.key == WornKey)?.value ?? 0;
+            if (!dead) alive = null;
+            ApplyColors();
+            SetExpression(dead ? "Talk" : was.expression);
+        }
+
+        void WearOut(SlotId slot, Equipped e)
+        {
+            if (e.fitted == null || !(Tears(slot) || slot == SlotId.Shoes)) return;
+            float worn = Worn;
+            if (worn > 0) e.fitted.MarkCloth(Tears(slot));
+            foreach (var r in e.renderers)
+            {
+                bool marked = r is SkinnedMeshRenderer s && s.sharedMesh == e.fitted.mesh;
+                foreach (var m in r.sharedMaterials)
+                {
+                    m.SetFloat("_Wear", marked && worn > 0 ? 1 : 0); m.SetFloat("_Worn", worn);
+                    if (marked && worn > 0) m.EnableKeyword("_WORN"); else m.DisableKeyword("_WORN");
+                }
+            }
+        }
+
+        // Skin under clothes is left out, so it can never show through them. Only behind the holes of worn-out ones it stays, a little deeper.
         void HideSkin()
         {
             if (torsoShape == null) return;
@@ -432,6 +500,14 @@ namespace SDCharacterBuilder
             if (zones.Count > 0)
                 for (int i = 0; i < covered.Length; i++)
                     if (!covered[i]) { var p = torsoShape.RestPoint(i); covered[i] = zones.Exists(z => z.Contains(p)); }
+            if (Worn > 0)
+                foreach (var slot in new[] { SlotId.Upper, SlotId.Lower })
+                    if (equipped.TryGetValue(slot, out var rag) && rag.fitted != null)
+                    {
+                        var ends = rag.fitted.Ends();
+                        for (int i = 0; i < covered.Length; i++)
+                            if (covered[i] && BodyShape.Bared(torsoShape.RestPoint(i), ends)) { covered[i] = false; basic[i] = true; }
+                    }
             torsoShape.Hide(covered);
             if (equipped.TryGetValue(SlotId.Inner, out var inner) && inner.fitted != null)
             {
@@ -679,6 +755,7 @@ namespace SDCharacterBuilder
             {
                 foreach (var r in e.renderers)
                     if (r is SkinnedMeshRenderer s) { e.fitted = ShapeOf(s); e.fitted.Apply(CurrentBuild()); break; }
+                WearOut(slot, e);
                 HideSkin();
             }
             if (slot == SlotId.Shoes) ApplyPose();
@@ -1148,7 +1225,7 @@ namespace SDCharacterBuilder
 
         void ShowLook()
         {
-            if (equipped.TryGetValue(SlotId.Eyes, out var e) && e.warped) IrisDisc.Look(e.warped, LooksAt);
+            if (equipped.TryGetValue(SlotId.Eyes, out var e) && e.warped) IrisDisc.Look(e.warped, LooksAt, Mathf.Max(0, WarpValue(SlotId.Eyes, "Gaze_Apart")));
         }
 
         /// <summary>For files: irises cut off at the lids as modelled, because other programs show a whole disc over the face.</summary>

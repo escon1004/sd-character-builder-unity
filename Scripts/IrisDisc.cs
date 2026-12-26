@@ -11,8 +11,8 @@ namespace SDCharacterBuilder
     public static class IrisDisc
     {
         /// <summary>Left and right of the character.</summary>
-        public static readonly string[] Looks = { "LookLeft", "LookRight", "LookUp", "LookDown" };
-        static readonly Vector2[] Ways = { Vector2.left, Vector2.right, Vector2.up, Vector2.down };
+        public static readonly string[] Looks = { "LookLeft", "LookRight", "LookUp", "LookDown", "LookApart" };
+        static readonly Vector2[] Ways = { Vector2.left, Vector2.right, Vector2.up, Vector2.down, new Vector2(0.75f, 0.35f) };      // the last one: right eye out and up, left eye out and down
         static readonly Vector2 Reach = new Vector2(0.022f, 0.017f);      // metres at the end of the sliders
         const float Height = 0.0032f;                                     // above the skin; the white of the eye lies at 0.002, the lashes higher
         const int Corners = 32;
@@ -97,21 +97,23 @@ namespace SDCharacterBuilder
                 var move = new Vector3[v.Length];
                 foreach (int i in points)
                 {
-                    var q = head.Unroll(toRest.MultiplyPoint3x4(v[i]));
-                    move[i] = fromRest.MultiplyPoint3x4(head.Roll(q + (Vector3)(Ways[s] * Reach))) - v[i];
+                    var at = toRest.MultiplyPoint3x4(v[i]);
+                    var way = s == 4 && at.x < 0 ? -Ways[s] : Ways[s];
+                    move[i] = fromRest.MultiplyPoint3x4(head.Roll(head.Unroll(at) + (Vector3)(way * Reach))) - v[i];
                 }
                 mesh.AddBlendShapeFrame(Looks[s], 100, move, null, null);
             }
         }
 
         /// <summary>Shows a look: x -1 to 1 = to the right or left of the character, y -1 to 1 = down or up.</summary>
-        public static void Look(SkinnedMeshRenderer r, Vector2 to)
+        public static void Look(SkinnedMeshRenderer r, Vector2 to, float apart = -1)
         {
             var mesh = r.sharedMesh;
             for (int s = 0; s < Looks.Length; s++)
             {
+                if (s == 4 && apart < 0) continue;      // stays as it is
                 int i = mesh.GetBlendShapeIndex(Looks[s]);
-                if (i >= 0) r.SetBlendShapeWeight(i, 100 * Mathf.Clamp01(s == 0 ? to.x : s == 1 ? -to.x : s == 2 ? to.y : -to.y));
+                if (i >= 0) r.SetBlendShapeWeight(i, 100 * Mathf.Clamp01(s == 0 ? to.x : s == 1 ? -to.x : s == 2 ? to.y : s == 3 ? -to.y : apart));
             }
         }
 

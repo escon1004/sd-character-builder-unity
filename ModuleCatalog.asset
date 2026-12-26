@@ -37548,6 +37548,22 @@ MonoBehaviour:
     - {fileID: 2800000, guid: 10ced3ea3bcdf7845ba4bab1b9a9cfa6, type: 3}
     - {fileID: 2800000, guid: 704ae25f02074ac48a6057baf00ea5b4, type: 3}
     - {fileID: 2800000, guid: 704ae25f02074ac48a6057baf00ea5b4, type: 3}
+  - id: dead
+    label: "\uD480\uB9B0 \uB208"
+    textures:
+    - {fileID: 2800000, guid: 2bf8ed19f5af4327ab56b0ca0d417335, type: 3}
+    - {fileID: 2800000, guid: 6096e6ab7199479886b59e85ab1d17cc, type: 3}
+    - {fileID: 2800000, guid: 3256fdefae41408e9bfd7380c886dcd7, type: 3}
+    - {fileID: 2800000, guid: 3af8e12f74624240a8bd4fa08488e786, type: 3}
+    - {fileID: 2800000, guid: 003b60f544184bb2ac6333e39298c3b5, type: 3}
+    - {fileID: 2800000, guid: 2a1ac34000e8478d9d3ab98569c4edb9, type: 3}
+    - {fileID: 2800000, guid: adccf57753a94338a34e2bcf32e01b5a, type: 3}
+    - {fileID: 2800000, guid: adf67f35141442c594012ccd8a9b082a, type: 3}
+    - {fileID: 2800000, guid: fb642830a8974aa39d98e5bab15720cc, type: 3}
+    - {fileID: 2800000, guid: f277cba2dbd8455cb7d6ef2f1f0f9686, type: 3}
+    - {fileID: 2800000, guid: c781c39a996942e3aa923e8e57c762a8, type: 3}
+    - {fileID: 2800000, guid: f344a82a27454c038a05b2ba3bc4afab, type: 3}
+    - {fileID: 2800000, guid: f344a82a27454c038a05b2ba3bc4afab, type: 3}
   motions:
   - id: Idle
     label: "\uAC00\uB9CC\uD788 \uC11C\uAE30"
@@ -39343,6 +39359,58 @@ MonoBehaviour:
     supportTurn: {x: 0, y: 0, z: 0}
     flapTime: 1.6
     flapAngle: 12
+  - id: Zombie_Idle
+    label: "\uC880\uBE44 \uC11C\uAE30"
+    clip: {fileID: 7400000, guid: a4cf4f4a1d0003d40a71c4b87decfb6a, type: 2}
+    fight: 1
+    item: 
+    hand: 23
+    other: 
+    group: "\uC880\uBE44"
+    twoHands: 0
+    supportMove: {x: 0, y: 0, z: 0}
+    supportTurn: {x: 0, y: 0, z: 0}
+    flapTime: 1.6
+    flapAngle: 12
+  - id: Zombie_Walk
+    label: "\uC880\uBE44 \uAC77\uAE30"
+    clip: {fileID: 7400000, guid: 925063787eb6b1b47a9a8328a44ba430, type: 2}
+    fight: 1
+    item: 
+    hand: 23
+    other: 
+    group: "\uC880\uBE44"
+    twoHands: 0
+    supportMove: {x: 0, y: 0, z: 0}
+    supportTurn: {x: 0, y: 0, z: 0}
+    flapTime: 1.6
+    flapAngle: 12
+  - id: Zombie_Claw
+    label: "\uC880\uBE44 \uD560\uD034\uAE30"
+    clip: {fileID: 7400000, guid: ff017536af504c042a9e033da1a59dc3, type: 2}
+    fight: 1
+    item: 
+    hand: 23
+    other: 
+    group: "\uC880\uBE44"
+    twoHands: 0
+    supportMove: {x: 0, y: 0, z: 0}
+    supportTurn: {x: 0, y: 0, z: 0}
+    flapTime: 0.6
+    flapAngle: 26
+  - id: Zombie_Lunge
+    label: "\uC880\uBE44 \uB2EC\uB824\uB4E4\uAE30"
+    clip: {fileID: 7400000, guid: 54a54946da18e7440b6a42a533471066, type: 2}
+    fight: 1
+    item: 
+    hand: 23
+    other: 
+    group: "\uC880\uBE44"
+    twoHands: 0
+    supportMove: {x: 0, y: 0, z: 0}
+    supportTurn: {x: 0, y: 0, z: 0}
+    flapTime: 0.6
+    flapAngle: 26
   - id: Damage
     label: "\uB9DE\uAE30"
     clip: {fileID: 7400000, guid: bcac4c1aea992c34ab8879ac05a3c0f6, type: 2}
