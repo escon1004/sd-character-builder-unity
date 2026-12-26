@@ -11,6 +11,8 @@
 
 ## 2. 설치
 
+컴퓨터에 [Git](https://git-scm.com)이 설치되어 있어야 합니다.
+
 1. 유니티에서 **Window > Package Manager**를 열고 **+**를 누른 뒤 **Install package from git URL**을 고릅니다.
 2. 아래 주소를 붙여 넣고 **Install**을 누릅니다. 약 140MB라 처음에는 몇 분 걸립니다.
 
@@ -21,9 +23,24 @@ https://github.com/escon1004/sd-character-builder-unity.git
 3. 목록에서 **SD Character Builder**를 고르고 **Samples** 탭에서 **Customizer** 옆의 **Import**를 누릅니다.
 4. `Assets/Samples/SD Character Builder/<버전>/Customizer/Customizer.unity`를 열고 Play를 누릅니다.
 
-업데이트할 때는 패키지를 고르고 **Update**를 누른 뒤 샘플을 다시 가져옵니다. 에셋 스토어 버전과는 같은 파일이 들어 있어 함께 설치하면 안 됩니다. 먼저 `Assets/CharacterBuilder`를 지우고, 그 안의 `Characters`에 저장한 프리팹은 따로 보관하세요.
+업데이트할 때는 패키지를 고르고 **Update**를 누른 뒤 샘플을 다시 가져옵니다. 게임에서 플레이어가 쓰게 하려면 Build Profiles의 씬 목록에 Customizer 씬을 넣습니다.
 
-게임에서 플레이어가 쓰게 하려면 Build Profiles의 씬 목록에 Customizer 씬을 넣습니다.
+에셋 스토어 버전과는 같은 파일이 들어 있어 함께 설치하면 안 됩니다. 먼저 `Assets/CharacterBuilder`를 지우고, 그 안의 `Characters`에 저장한 프리팹은 따로 보관하세요.
+
+### AI에게 설치 맡기기
+
+Claude Code, Codex(GPT), Gemini CLI처럼 파일을 다룰 수 있는 AI 코딩 도구에서 자신의 유니티 프로젝트를 열고 아래 글을 붙여 넣으세요.
+
+```text
+이 유니티 프로젝트에 SD Character Builder를 넣어 줘: https://github.com/escon1004/sd-character-builder-unity
+
+1. 저장소의 README_ko.md, LICENSE_ko.md, "Third-Party Notices.txt"를 읽어. 스크립트에 위험한 부분이 없는지, 내 프로젝트와 충돌하지 않는지 검사해. 유니티 버전(6000.5 이상), URP, Input System, Assets/CharacterBuilder에 이전 버전이 있는지 확인해. 무엇이든 바꾸기 전에 결과를 먼저 알려 줘.
+2. 내가 동의하면 Packages/manifest.json의 dependencies에 "com.bluestargames.sdcharacterbuilder": "https://github.com/escon1004/sd-character-builder-unity.git"을 추가해. 내 다른 파일과 설정은 묻지 않고 바꾸지 마.
+3. 유니티가 패키지를 가져오게 한 뒤 Customizer 샘플을 가져와. Customizer 씬을 열고 Play를 눌러 오류가 없는지 확인해. 에디터를 직접 다룰 수 없으면 내가 무엇을 누르고 무엇을 보면 되는지 알려 줘.
+4. 무엇을 추가했는지와 라이선스에서 내가 지켜야 할 것을 알려 줘. 그다음 캐릭터만 만들지, 게임 내 커스터마이즈 기능으로 넣을지 물어봐.
+```
+
+프로젝트 폴더를 열 수 없는 채팅창에서는 할 수 없습니다.
 
 ## 3. 캐릭터 꾸미기 화면
 
@@ -159,7 +176,9 @@ light.SetExpression("Smile");
 [SD Character Builder Community License 1.1](../LICENSE.md)([한국어 번역](../LICENSE_ko.md))을 따릅니다. MIT나 GPL이 아닌 자체 라이선스입니다. 요약하면 다음과 같습니다.
 
 - 만든 캐릭터와 내장 파츠는 출처 표기 없이 상업적으로 써도 됩니다.
-- 툴을 게임 내 커스터마이즈 기능으로 넣어 유저에게 제공해도 됩니다. 상업적인 게임도 되고, 기능을 수정한 툴도 됩니다. 출처만 표기하면 되고 소스 코드는 공개하지 않아도 됩니다.
-- 툴 자체를 파는 것은 안 됩니다. 기능이 바뀌어 원본 툴과 호환이 깨진 툴도 상업적으로 재배포할 수 없습니다. 원본 툴을 바탕으로 오픈소스 생태계가 만들어지기를 바라기 때문입니다.
+- 툴을 게임 내 커스터마이즈 기능으로 넣어 유저에게 제공하는 것은 아무 문제가 없습니다. 상업적인 게임도 되고, 기능을 수정한 툴도 됩니다. 출처만 표기하면 되고 소스 코드는 공개하지 않아도 됩니다.
+- 툴 자체를 파는 것은 안 됩니다. 수정한 툴, 곧 어떤 식으로든 기능이 바뀌어 원본 툴과 호환이 깨진 툴도 상업적으로 재배포할 수 없습니다. 원본 툴을 바탕으로 오픈소스 생태계가 만들어지기를 바라기 때문입니다.
+
+기능 추가 제안이나 버그 수정은 [PR(Pull Request)](https://github.com/escon1004/sd-character-builder-unity/pulls)로 받습니다.
 
 이 요약이 아니라 라이선스 원문이 적용됩니다. Noto 글꼴은 SIL Open Font License 1.1을 따릅니다. [Third-Party Notices](../Third-Party%20Notices.txt)를 참고하세요.
