@@ -1044,7 +1044,7 @@ namespace SDCharacterBuilder
             else if ((t.channel == Mustache || t.channel == Beard) && colors.TryGetValue(Hair, out var head)) c = head;
             // Parts modelled in the skin or hair colour (horn roots, animal fur) follow it.
             else if (colors.TryGetValue(Skin, out var skin) && Same(t.original, Skin)) c = skin;
-            else if (colors.TryGetValue(Hair, out var hair) && Same(t.original, Hair)) c = hair;
+            else if (t.channel.IndexOf('/') < 0 && colors.TryGetValue(Hair, out var hair) && Same(t.original, Hair)) c = hair;     // not gold on hats, clothes and gear
             c.a = t.original.a;
             return c;
         }

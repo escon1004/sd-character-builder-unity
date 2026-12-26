@@ -6,6 +6,7 @@
 - New gear: Roman shield, Roman javelin, stone spear.
 - Muscle slider, full beard, grey iris, eyelid line color.
 - Fixed a crash with helmets that cover hair and ears.
+- Hats and clothes with gold parts keep their gold when the hair color changes.
 
 ## [0.2.2]
 
