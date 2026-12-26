@@ -423,10 +423,11 @@ namespace SDCharacterBuilder
             bool Bare(Vector3 p) => p.y > from || p.y < to;
 
             var covered = new bool[torsoShape.VertexCount];
+            var basic = new bool[covered.Length];      // under the basic clothes
             foreach (var e in equipped)
                 if (e.Value.index >= 0)
                     foreach (int i in catalog.Find(e.Key).modules[e.Value.index].covers)
-                        if (i < covered.Length && !(e.Key == SlotId.Inner && Bare(torsoShape.RestPoint(i)))) covered[i] = true;
+                        if (i < covered.Length && !(e.Key == SlotId.Inner && Bare(torsoShape.RestPoint(i)))) { covered[i] = true; basic[i] |= e.Key == SlotId.Inner; }
             if (zones.Count > 0)
                 for (int i = 0; i < covered.Length; i++)
                     if (!covered[i]) { var p = torsoShape.RestPoint(i); covered[i] = zones.Exists(z => z.Contains(p)); }
@@ -457,7 +458,7 @@ namespace SDCharacterBuilder
             int shoes = GetEquipped(SlotId.Shoes);
             float shaft = shoes < 0 ? 0 : catalog.Find(SlotId.Shoes).modules[shoes].hideBelow;
             if (shaft < 0.05f) shaft = 0;      // low shoes end below the ankle
-            if (torsoShape.tuckAt == shaft) return;
+            if (!torsoShape.Sink(basic) && torsoShape.tuckAt == shaft) return;
             torsoShape.tuckAt = shaft;
             torsoShape.Apply(CurrentBuild());
         }

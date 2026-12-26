@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.1]
+
+- Fixed skin showing through the white basic suit when the arms come forward.
+- Ballistic helmets, school skirt and sports shorts have about a third fewer triangles.
+
 ## [0.2.0]
 
 - First version that installs from a Git address.

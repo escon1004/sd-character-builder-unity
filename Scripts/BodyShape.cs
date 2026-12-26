@@ -49,6 +49,17 @@ namespace SDCharacterBuilder
         /// <summary>Skin this high goes in a little so that it stays inside the shaft of a shoe when the foot turns. 0 = nothing.</summary>
         public float tuckAt;
 
+        bool[] sunk;
+
+        /// <summary>Skin under the basic clothes goes in a little, so that it stays under their edge when arms and legs move.</summary>
+        /// <returns>True if that changes anything: call Apply then.</returns>
+        public bool Sink(bool[] under)
+        {
+            bool same = sunk != null && System.Linq.Enumerable.SequenceEqual(sunk, under);
+            sunk = under;
+            return !same;
+        }
+
         /// <summary>Clothes this high go in a little to stay behind the waistband of trousers or a skirt. 0 = nothing.</summary>
         public float waistAt;
 
@@ -97,6 +108,7 @@ namespace SDCharacterBuilder
             {
                 var p = rest[i];
                 if (tuckAt > 0) p -= normals[i] * (0.006f * (1 - Mathf.SmoothStep(0, 1, Mathf.InverseLerp(tuckAt + 0.012f, tuckAt + 0.05f, p.y))));
+                if (sunk != null && sunk[i]) p -= normals[i] * 0.003f;
                 if (waistAt > 0) p -= normals[i] * (0.005f * (1 - Mathf.SmoothStep(0, 1, Mathf.InverseLerp(waistAt + 0.004f, waistAt + 0.022f, p.y))));
                 if (tuckIn != null) p += tuckIn[i];
                 var q = Move(p, k);
