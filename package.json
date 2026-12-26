@@ -1,0 +1,30 @@
+{
+  "name": "com.bluestargames.sdcharacterbuilder",
+  "version": "1.1.0",
+  "displayName": "SD Character Builder",
+  "unity": "6000.5",
+  "description": "Build a chibi (SD) character from swappable parts, change its colors and proportions, and save it as a prefab, FBX or GLB. Works in the editor and in your game.",
+  "author": {
+    "name": "BlueStar Games"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "documentationUrl": "https://github.com/escon1004/sd-character-builder-unity/blob/HEAD/Documentation~/Manual.md",
+  "licensesUrl": "https://github.com/escon1004/sd-character-builder-unity/blob/HEAD/LICENSE.md",
+  "changelogUrl": "https://github.com/escon1004/sd-character-builder-unity/blob/HEAD/CHANGELOG.md",
+  "dependencies": {
+    "com.unity.inputsystem": "1.19.0",
+    "com.unity.render-pipelines.universal": "17.5.0",
+    "com.unity.ugui": "2.5.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.ui": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Customizer",
+      "description": "The character customizer scene. Open it and press Play.",
+      "path": "Samples~/Customizer"
+    }
+  ]
+}

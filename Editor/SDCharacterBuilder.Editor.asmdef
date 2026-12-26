@@ -1,0 +1,11 @@
+{
+    "name": "SDCharacterBuilder.Editor",
+    "rootNamespace": "SDCharacterBuilder",
+    "references": [
+        "SDCharacterBuilder"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": true
+}

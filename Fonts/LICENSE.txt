@@ -1,0 +1,4 @@
+The fonts in this folder are Noto fonts under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+
+NotoSansKR-Medium.ttf, NotoSansKR-Bold.ttf: Noto Sans KR
+NotoSansCJKsc-Regular.otf, NotoSansCJKjp-Regular.otf: subsets of Noto Sans CJK 2.004, (c) 2014-2021 Adobe (http://www.adobe.com/)

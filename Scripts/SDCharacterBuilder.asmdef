@@ -1,0 +1,9 @@
+{
+    "name": "SDCharacterBuilder",
+    "rootNamespace": "SDCharacterBuilder",
+    "references": [
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "autoReferenced": true
+}
