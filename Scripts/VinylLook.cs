@@ -30,7 +30,7 @@ namespace SDCharacterBuilder
             if (material == CharacterCustomizer.EyeWhite) return Kind.EyeWhite;
             if (material == CharacterCustomizer.IrisMaterial || material.StartsWith("Eye_")) return Kind.Iris;
             if (material == CharacterCustomizer.Skin || material == "EarInner" || material.StartsWith("Blush")) return Kind.Skin;
-            if (material == CharacterCustomizer.Hair || material == "EarFur" || material.StartsWith("Tail")) return Kind.Hair;
+            if (material == CharacterCustomizer.Hair || material == CharacterCustomizer.Beard || material == CharacterCustomizer.Mustache || material == "EarFur" || material.StartsWith("Tail")) return Kind.Hair;
             if (material.StartsWith("Mech") || material.StartsWith("Gear") || material.StartsWith("Horn") || material == "HatVisor") return Kind.Glossy;
             if (module.Contains("Plate") || module.Contains("Armor") || module.StartsWith("SF_") || module.StartsWith("Hat_SF_") || module.Contains("Robot")) return Kind.Glossy;
             return Kind.Cloth;

@@ -158,6 +158,15 @@ namespace SDCharacterBuilder
 테두리|Trim|镶边|縁取り
 펌프킨 팬츠|Pumpkin pants|南瓜裤|かぼちゃパンツ
 밑단|Hem|下摆|裾
+바탕|Base|底色|地の色
+무늬 1|Pattern 1|花纹 1|模様 1
+무늬 2|Pattern 2|花纹 2|模様 2
+무늬 2와 버클|Pattern 2 and buckle|花纹 2 和带扣|模様 2 とバックル
+이름표와 안쪽 티셔츠|Name tag and undershirt|名牌和内搭T恤|名札とインナーシャツ
+방탄조끼|Ballistic vest|防弹背心|防弾ベスト
+금색 테두리|Gold trim|金色镶边|金の縁取り
+매듭과 꽃 자수|Knots and flower embroidery|盘扣和花卉刺绣|飾りボタンと花の刺繍
+안감|Lining|里衬|裏地
 셔츠와 약장|Shirt and ribbons|衬衫和勋略|シャツと略綬
 넥타이, 견장, 이름표|Tie, epaulettes, name tag|领带、肩章、名牌|ネクタイ、肩章、名札
 금단추|Gold buttons|金纽扣|金ボタン
@@ -302,6 +311,10 @@ U자|U shape|U形|U字
 테두리와 목 고리|Trim and neck ring|镶边和颈环|縁取りと首リング
 바이저 유리|Visor glass|面罩玻璃|バイザーのガラス
 안드로이드 슈트|Android suit|仿生人战衣|アンドロイド服
+군복 상의|Fatigue jacket|迷彩上衣|迷彩服の上着
+군복 바지|Fatigue pants|迷彩裤|迷彩服のズボン
+군복과 방탄조끼|Fatigues with vest|迷彩服和防弹背心|迷彩服と防弾ベスト
+치파오|Qipao|旗袍|チャイナドレス
 정복 바지|Formal pants|礼服裤|礼装パンツ
 정복 치마|Formal skirt|礼服裙|礼装スカート
 정복 재킷|Formal jacket|礼服外套|礼装ジャケット

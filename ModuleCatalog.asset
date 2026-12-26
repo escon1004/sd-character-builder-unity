@@ -9065,6 +9065,144 @@ MonoBehaviour:
         bottom: 0
         n: 0
         m: 0
+    - id: Modern_11_Fatigue_Upper
+      label: "\uAD70\uBCF5 \uC0C1\uC758"
+      prefab: {fileID: 919132149155446097, guid: 59d3ff6c0428bc4468359db898d13de4, type: 3}
+      thumbnail: {fileID: 2800000, guid: 887fd1102a8f1b249ad4644b91f30750, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.12
+        sideMax: 0.283
+        bottom: 0.5
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.41
+        top: 0.598
+      - sideMin: 0.052
+        sideMax: 0.12
+        bottom: 0.598
+        top: 0.64
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uD0D5"
+      - material: ClothSub
+        label: "\uBB34\uB2AC 1"
+      - material: ClothAccent
+        label: "\uC774\uB984\uD45C\uC640 \uC548\uCABD \uD2F0\uC154\uCE20"
+      - material: ClothExtra
+        label: "\uBB34\uB2AC 2"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Modern_13_FatigueVest_Upper
+      label: "\uAD70\uBCF5\uACFC \uBC29\uD0C4\uC870\uB07C"
+      prefab: {fileID: 919132149155446097, guid: 382d7e33887f90d4daeafad65e9ee82c, type: 3}
+      thumbnail: {fileID: 2800000, guid: cb6a4ae59a7de6f419909c49d3c27e3a, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.12
+        sideMax: 0.283
+        bottom: 0.5
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.43
+        top: 0.598
+      - sideMin: 0.052
+        sideMax: 0.12
+        bottom: 0.598
+        top: 0.64
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uD0D5"
+      - material: ClothSub
+        label: "\uBB34\uB2AC 1"
+      - material: ClothAccent
+        label: "\uBC29\uD0C4\uC870\uB07C"
+      - material: ClothExtra
+        label: "\uBB34\uB2AC 2"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
     - id: Modern_15_Dress_Upper
       label: "\uC815\uBCF5 \uC7AC\uD0B7"
       prefab: {fileID: 919132149155446097, guid: 924f1303861d2ea4c98fba9f2dacec74, type: 3}
@@ -9498,6 +9636,79 @@ MonoBehaviour:
         label: "\uD5C8\uB9AC\uB760\uC640 \uB9AC\uBCF8"
       - material: ClothExtra
         label: "\uB2E8\uCD94"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Modern_14_Qipao_Full
+      label: "\uCE58\uD30C\uC624"
+      prefab: {fileID: 919132149155446097, guid: 68ac6fc3ded368941b9be123892a77f5, type: 3}
+      thumbnail: {fileID: 2800000, guid: 442fb3b3b4de14a448c00fd695a87959, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.12
+        sideMax: 0.14
+        bottom: 0.5
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.4
+        top: 0.598
+      - sideMin: 0.052
+        sideMax: 0.12
+        bottom: 0.598
+        top: 0.64
+      - sideMin: 0
+        sideMax: 0.066
+        bottom: 0.3
+        top: 0.4
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 1
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uCE58\uD30C\uC624"
+      - material: ClothSub
+        label: "\uAE08\uC0C9 \uD14C\uB450\uB9AC"
+      - material: ClothAccent
+        label: "\uB9E4\uB4ED\uACFC \uAF43 \uC790\uC218"
+      - material: ClothExtra
+        label: "\uC548\uAC10"
       hideModules: []
       hairAbove: {x: 0, y: 0, z: 0, w: 0}
       pivot: {x: 0, y: 0, z: 0}
@@ -10300,6 +10511,63 @@ MonoBehaviour:
         label: "\uBC11\uB2E8"
       - material: ClothAccent
         label: "\uB048"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Modern_12_Fatigue_Lower
+      label: "\uAD70\uBCF5 \uBC14\uC9C0"
+      prefab: {fileID: 919132149155446097, guid: 3b612060a989d014fb97d646815e2c6b, type: 3}
+      thumbnail: {fileID: 2800000, guid: 8e863f1eb11a5134591322f4af5a1586, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 9
+        bottom: 0.092
+        top: 0.446
+      hem: 0.084
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uD0D5"
+      - material: ClothSub
+        label: "\uBB34\uB2AC 1"
+      - material: ClothAccent
+        label: "\uD5C8\uB9AC\uB760"
+      - material: ClothExtra
+        label: "\uBB34\uB2AC 2\uC640 \uBC84\uD074"
       hideModules: []
       hairAbove: {x: 0, y: 0, z: 0, w: 0}
       pivot: {x: 0, y: 0, z: 0}
