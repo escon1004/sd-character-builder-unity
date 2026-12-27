@@ -53,9 +53,9 @@ namespace SDCharacterBuilder
             return rim;
         }
 
-        /// <summary>For hats that come down over the ears: how far they reach below their edge plane, all the way round.</summary>
+        /// <summary>How far the hat reaches below its edge plane, all the way round (for hats that come down over the ears), or above it (for hats that are open at the top).</summary>
         /// <param name="rim">From Rim. Only what lies this far out counts, because straps and buckles hang down further inside.</param>
-        public static float[] Lips(Mesh hat, float[] rim, Matrix4x4 pose, Vector4 plane, Vector3 middle)
+        public static float[] Lips(Mesh hat, float[] rim, Matrix4x4 pose, Vector4 plane, Vector3 middle, bool above = false)
         {
             var frame = new Frame(plane, middle);
             var lips = new float[72];
@@ -71,16 +71,17 @@ namespace SDCharacterBuilder
                     var p = Vector3.Lerp(a, b, k / 40f);
                     var flat = frame.Flat(p);
                     int d = Mathf.Min(lips.Length - 1, (int)(frame.Turn(flat) * lips.Length));
-                    if (flat.magnitude >= rim[d] * 0.98f) lips[d] = Mathf.Max(lips[d], Room - frame.Height(p));
+                    if (flat.magnitude >= rim[d] * 0.98f) lips[d] = Mathf.Max(lips[d], Room + (above ? frame.Height(p) : -frame.Height(p)));
                 }
             }
             return lips;
         }
 
         /// <summary>A copy of a hair mesh for wearing under the hat, sliders included.</summary>
-        public static Mesh Tuck(Mesh hair, Matrix4x4 pose, Vector4 plane, Vector3 middle, float[] rim, float[] lips = null)
+        /// <param name="tops">Only for hats that are open at the top, such as a crown or a strap: hair above the edge stays, and beyond the top of the hat it is back in its own shape too.</param>
+        public static Mesh Tuck(Mesh hair, Matrix4x4 pose, Vector4 plane, Vector3 middle, float[] rim, float[] lips = null, float[] tops = null)
         {
-            var cut = new Cut { frame = new Frame(plane, middle), rim = rim, lips = lips, at = new List<Vector3>(hair.vertices) };
+            var cut = new Cut { frame = new Frame(plane, middle), rim = rim, lips = lips, tops = tops, at = new List<Vector3>(hair.vertices) };
             int old = cut.at.Count;
             for (int i = 0; i < old; i++)
             {
@@ -122,7 +123,7 @@ namespace SDCharacterBuilder
         class Cut
         {
             public Frame frame;
-            public float[] rim, lips;
+            public float[] rim, lips, tops;
             public List<Vector3> at;                                    // where the points are
             public readonly List<Vector3> way = new List<Vector3>();    // how far each one moves
             readonly List<Vector2Int> halves = new List<Vector2Int>();  // the two points that every new point lies between
@@ -135,7 +136,7 @@ namespace SDCharacterBuilder
             {
                 var flat = frame.Flat(p);
                 float most = Around(rim, flat);
-                return flat.magnitude + Room + Lean * Mathf.Max(0, frame.Height(p)) - most;
+                return flat.magnitude + Room + (tops == null ? Lean * Mathf.Max(0, frame.Height(p)) : 0) - most;
             }
 
             float Around(float[] all, Vector3 flat)
@@ -146,7 +147,13 @@ namespace SDCharacterBuilder
             }
 
             // How much of its own shape and of its sliders the hair keeps: nothing at the rim, everything further down.
-            public float Own(Vector3 p, float beyond) => Mathf.SmoothStep(0, 1, (-frame.Height(p) - (lips == null ? Lip : Around(lips, frame.Flat(p)))) / Mathf.Max(Fall, beyond * Reach));
+            public float Own(Vector3 p, float beyond)
+            {
+                float away = -frame.Height(p);
+                var held = lips;
+                if (tops != null && away < 0) { away = -away; held = tops; }
+                return Mathf.SmoothStep(0, 1, (away - (held == null ? Lip : Around(held, frame.Flat(p)))) / Mathf.Max(Fall, beyond * Reach));
+            }
 
             // How a point beyond the rim comes in: all the way at the rim and less and less below it.
             public Vector3 Way(Vector3 p)
@@ -191,7 +198,7 @@ namespace SDCharacterBuilder
                 while (todo.Count > 0)
                 {
                     var f = todo.Pop();
-                    if (frame.Height(at[f.x]) > 0 && frame.Height(at[f.y]) > 0 && frame.Height(at[f.z]) > 0) continue;
+                    if (tops == null && frame.Height(at[f.x]) > 0 && frame.Height(at[f.y]) > 0 && frame.Height(at[f.z]) > 0) continue;
                     if (left > 0 && (Bends(f.x, f.y) || Bends(f.y, f.z) || Bends(f.z, f.x)))
                     {
                         left--;

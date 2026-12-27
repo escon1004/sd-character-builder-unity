@@ -243,6 +243,22 @@ namespace SDCharacterBuilder
 어깨 길이|Shoulder length|及肩|肩の長さ
 목덜미 잔머리|Short nape hair|颈后碎发|短い襟足
 볼륨 단발|Airy bob|蓬松短发|ふんわりボブ
+긴 커튼|Long curtain|长八字刘海|長めカーテン
+한쪽으로 길게|Long side sweep|长斜刘海|長めの片側流し
+세 갈래 앞머리|Split bangs|三段刘海|三つ分け前髪
+옆 날개 앞머리|Winged bangs|侧翼刘海|サイドウイング前髪
+넓은 앞머리|Broad bangs|宽刘海|幅広前髪
+톱니 올백|Jagged hairline|锯齿背头|ギザギザ生え際
+뻗친 앞머리|Spiky bangs|刺猬刘海|ツンツン前髪
+별 모양 앞머리|Star tuft|星形刘海|星形の前髪
+짧은 두 층|Short two-layer|双层短发|短め二段レイヤー
+뾰족한 양옆|Sharp sides|两侧尖翘|とがったサイド
+뻗친 층단발|Flipped layers|外翘层次短发|外ハネレイヤーボブ
+뒤가 뻗친 단발|Flicked bob|后翘短发|後ろハネボブ
+뾰족 단발|Pointed bob|尖尾短发|とがり毛先ボブ
+뾰족 짧은 머리|Short spikes|短刺头|短めツンツン
+사방으로 뻗침|Spiky all over|四面翘发|四方にツンツン
+가닥 뻗침|Wide flicks|缕缕外翘|毛束ハネ
 높은 포니테일|High ponytail|高马尾|高めポニーテール
 낮은 포니테일|Low ponytail|低马尾|低めポニーテール
 옆 포니테일|Side ponytail|侧马尾|サイドテール

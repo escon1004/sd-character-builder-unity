@@ -1378,6 +1378,366 @@ MonoBehaviour:
         bottom: 0
         n: 0
         m: 0
+    - id: HairFront_22_LongCurtain
+      label: "\uAE34 \uCEE4\uD2BC"
+      prefab: {fileID: 919132149155446097, guid: 439ee7c4cd6122d43823a9a8a693e030, type: 3}
+      thumbnail: {fileID: 2800000, guid: e5d0b17aa45ef7e48ae8a3c7b5fd6ace, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairFront_23_LongSweep
+      label: "\uD55C\uCABD\uC73C\uB85C \uAE38\uAC8C"
+      prefab: {fileID: 919132149155446097, guid: f99916f4866eb1348a06c8a4be5f47cf, type: 3}
+      thumbnail: {fileID: 2800000, guid: 08782677b5ad1bb4fa7005b4b13ab4cc, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairFront_24_ThreePart
+      label: "\uC138 \uAC08\uB798 \uC55E\uBA38\uB9AC"
+      prefab: {fileID: 919132149155446097, guid: 07163094a4863164aa3a218d546f5baf, type: 3}
+      thumbnail: {fileID: 2800000, guid: 01d396e4c2acedc4eba97d728cbcce80, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairFront_25_ThreePartWing
+      label: "\uC606 \uB0A0\uAC1C \uC55E\uBA38\uB9AC"
+      prefab: {fileID: 919132149155446097, guid: 542b833c1948fe54c9442bfaab019b8d, type: 3}
+      thumbnail: {fileID: 2800000, guid: cc0ef94446d11d748a0e585996525772, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairFront_26_BroadFringe
+      label: "\uB113\uC740 \uC55E\uBA38\uB9AC"
+      prefab: {fileID: 919132149155446097, guid: 94a14050cee552a4bb075d2d04052bde, type: 3}
+      thumbnail: {fileID: 2800000, guid: 95cc1f32ddf9481489afe282a929ac28, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairFront_27_JaggedLine
+      label: "\uD1B1\uB2C8 \uC62C\uBC31"
+      prefab: {fileID: 919132149155446097, guid: 3a6ca735497e1be4e80aefcd1f3cbdb6, type: 3}
+      thumbnail: {fileID: 2800000, guid: 1c244bf143c0e4842849d85272f7d38a, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairFront_28_SpikyFringe
+      label: "\uBED7\uCE5C \uC55E\uBA38\uB9AC"
+      prefab: {fileID: 919132149155446097, guid: caaa6abf9b8875246a9b7f48490c90a8, type: 3}
+      thumbnail: {fileID: 2800000, guid: f0cbdcc1262bef94aba13b95365e3506, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairFront_29_StarTuft
+      label: "\uBCC4 \uBAA8\uC591 \uC55E\uBA38\uB9AC"
+      prefab: {fileID: 919132149155446097, guid: deddf48b263784046aaf0e5968775833, type: 3}
+      thumbnail: {fileID: 2800000, guid: 3cc0e86f01caf4c498816c39cf956997, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
   - id: 16
     label: "\uC606\uBA38\uB9AC"
     optional: 1
@@ -2069,6 +2429,366 @@ MonoBehaviour:
       label: "\uBCFC\uB968 \uB2E8\uBC1C"
       prefab: {fileID: 919132149155446097, guid: a975fd0bccecad244b7077ede813ff35, type: 3}
       thumbnail: {fileID: 2800000, guid: beb28eeef32ed17458b7e80b1327c683, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairBack_13_TwoLayer
+      label: "\uC9E7\uC740 \uB450 \uCE35"
+      prefab: {fileID: 919132149155446097, guid: 1b0bf4dcb22ea6b4681ad5fccc0ed8f4, type: 3}
+      thumbnail: {fileID: 2800000, guid: 091ac0592e72015439e0063948b7aee8, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairBack_14_SharpSides
+      label: "\uBFB0\uC871\uD55C \uC591\uC606"
+      prefab: {fileID: 919132149155446097, guid: d49092c12ff607d4790625570dfc4f6d, type: 3}
+      thumbnail: {fileID: 2800000, guid: 06c106d3c0c4e7e47929229b5e8540a1, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairBack_15_FlippedBob
+      label: "\uBED7\uCE5C \uCE35\uB2E8\uBC1C"
+      prefab: {fileID: 919132149155446097, guid: 5f989ee1e87b22349875da65a279125e, type: 3}
+      thumbnail: {fileID: 2800000, guid: da92bd050652c574e8fd4622e18f0146, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairBack_16_FlickBob
+      label: "\uB4A4\uAC00 \uBED7\uCE5C \uB2E8\uBC1C"
+      prefab: {fileID: 919132149155446097, guid: f7801ed6f3a9ca049aa31762d9a26daa, type: 3}
+      thumbnail: {fileID: 2800000, guid: 7a3ca24db2c2eb341886f00b3fc2b35b, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairBack_17_PointedBob
+      label: "\uBFB0\uC871 \uB2E8\uBC1C"
+      prefab: {fileID: 919132149155446097, guid: 881ff1b845b63f14284f3c96af0a12bb, type: 3}
+      thumbnail: {fileID: 2800000, guid: 879a0407dc1b34c4aac66c20875135d1, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairBack_18_SpikyShort
+      label: "\uBFB0\uC871 \uC9E7\uC740 \uBA38\uB9AC"
+      prefab: {fileID: 919132149155446097, guid: ae61f1f8d3e04d4478a61b47583f8cbb, type: 3}
+      thumbnail: {fileID: 2800000, guid: 69251e86dec19664aa9377f887fce0ef, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairBack_19_SpikyAll
+      label: "\uC0AC\uBC29\uC73C\uB85C \uBED7\uCE68"
+      prefab: {fileID: 919132149155446097, guid: 75a954925ad4e9645a92877ce2b30a4c, type: 3}
+      thumbnail: {fileID: 2800000, guid: 93311eb4c090f064a985b0ed9f9b3f9e, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames: []
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: HairBack_20_WideFlicks
+      label: "\uAC00\uB2E5 \uBED7\uCE68"
+      prefab: {fileID: 919132149155446097, guid: 8f8907cd4f5e5fd45a4448ff19c78807, type: 3}
+      thumbnail: {fileID: 2800000, guid: c9148bce4ad9681458869c26663064b9, type: 3}
       malePrefab: {fileID: 0}
       maleThumbnail: {fileID: 0}
       fits: []
@@ -32086,18 +32806,26 @@ MonoBehaviour:
       - Horn_08_Goat
       - Horn_09_Antler
       - Horn_10_Cow
-      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      - HairHighBunTail_01
+      - HairHighPonyTail_01
+      - HairPonyTail_01
+      - HairSidePonyTail_01
+      - HairTwinBunTail_01
+      - HairTwinBunTail_02
+      - HairTwinBunTail_03
+      - HairTwinTail_01
+      hairAbove: {x: 0, y: 0.9932, z: -0.116, w: 0.7723}
       pivot: {x: 0, y: 0.862, z: 0.022}
       grow: 0
       room:
-        center: {x: 0, y: 0.6, z: 0.022}
-        side: 0.208
-        front: 0.212
-        back: 0.205
-        top: 0.217
-        bottom: 2
-        n: 2
-        m: 12
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
       earRoom:
         center: {x: 0, y: 0.6, z: 0.022}
         side: 0.208
@@ -32162,18 +32890,26 @@ MonoBehaviour:
       - Horn_08_Goat
       - Horn_09_Antler
       - Horn_10_Cow
-      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      - HairHighBunTail_01
+      - HairHighPonyTail_01
+      - HairPonyTail_01
+      - HairSidePonyTail_01
+      - HairTwinBunTail_01
+      - HairTwinBunTail_02
+      - HairTwinBunTail_03
+      - HairTwinTail_01
+      hairAbove: {x: 0, y: 0.9932, z: -0.116, w: 0.7723}
       pivot: {x: 0, y: 0.862, z: 0.022}
       grow: 0
       room:
-        center: {x: 0, y: 0.6, z: 0.022}
-        side: 0.208
-        front: 0.212
-        back: 0.205
-        top: 0.217
-        bottom: 2
-        n: 2
-        m: 12
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
       earRoom:
         center: {x: 0, y: 0.6, z: 0.022}
         side: 0.208
@@ -32694,18 +33430,26 @@ MonoBehaviour:
       - Horn_08_Goat
       - Horn_09_Antler
       - Horn_10_Cow
-      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      - HairHighBunTail_01
+      - HairHighPonyTail_01
+      - HairPonyTail_01
+      - HairSidePonyTail_01
+      - HairTwinBunTail_01
+      - HairTwinBunTail_02
+      - HairTwinBunTail_03
+      - HairTwinTail_01
+      hairAbove: {x: 0, y: 1, z: 0, w: 0.822}
       pivot: {x: 0, y: 0.862, z: 0.022}
       grow: 0
       room:
-        center: {x: 0, y: 0.6, z: 0.022}
-        side: 0.245
-        front: 0.245
-        back: 0.235
-        top: 0.217
-        bottom: 2
-        n: 2
-        m: 12
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
       earRoom:
         center: {x: 0, y: 0.6, z: 0.022}
         side: 0.245
@@ -32877,18 +33621,18 @@ MonoBehaviour:
       - material: HatAccent
         label: "\uCCAD\uB85D \uBCF4\uC11D"
       hideModules: []
-      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      hairAbove: {x: 0, y: 0.9977, z: 0.0685, w: 0.9278}
       pivot: {x: 0, y: 0.862, z: 0.022}
       grow: 0
       room:
         center: {x: 0, y: 0.8, z: 0.022}
-        side: 0.214
-        front: 0.222
-        back: 0.214
-        top: 0.19
+        side: 0.9
+        front: 0.9
+        back: 0.9
+        top: 0.9
         bottom: 2.5
-        n: 2.1
-        m: 2.4
+        n: 2
+        m: 2
       earRoom:
         center: {x: 0, y: 0, z: 0}
         side: 0
@@ -33946,7 +34690,7 @@ MonoBehaviour:
       - HairTwinBunTail_02
       - HairTwinBunTail_03
       - HairTwinTail_01
-      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      hairAbove: {x: 0, y: 0.9863, z: -0.1652, w: 0.8771}
       pivot: {x: 0, y: 0.862, z: 0.022}
       grow: 0
       room:

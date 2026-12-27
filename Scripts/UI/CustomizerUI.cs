@@ -15,7 +15,7 @@ namespace SDCharacterBuilder
         }
 
         /// <summary>The number of this tool, shown at the bottom left. Keep it the same as on the store page.</summary>
-        public const string Version = "0.2.6";
+        public const string Version = "0.2.7";
 
         const string SaveTab = "저장", FightTab = "전투";
         const float TailYaw = 125f;        // tails are hidden behind the body from the front

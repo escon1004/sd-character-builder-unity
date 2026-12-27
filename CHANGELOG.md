@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.7]
+
+- 16 hair parts for eight new hairstyles: long curtains, a long side sweep, winged bangs, flipped and pointed bobs, and spiky cuts.
+- Fixed: wide hair had holes behind the ears under the king's crown, two turbans, the Joseon hat and the welding mask. Hair keeps its shape below them now, and high ponytails and buns are hidden under the turbans and the Joseon hat, as under other hats.
+- Fixed: the ribbon of the princess dress sank into the skirt in motion. The belts of four Joseon tops hang better too.
+
 ## [0.2.6]
 
 - Fixed: the shoulder guards of the plate armor hung at a slant. They are level now.

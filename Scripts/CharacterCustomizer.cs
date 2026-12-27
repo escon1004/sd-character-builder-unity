@@ -808,9 +808,13 @@ namespace SDCharacterBuilder
             if (changed != SlotId.Hat && !IsNearHat(changed)) return;
             var hat = WornHat;
             bool room = hat != null && hat.room.side > 0;       // a closed helmet cuts all hair to its room, other hats tuck the loose hair in
-            var rim = hat == null || room ? null : RimOf(hat);
+            bool open = room && hat.hairAbove.w < 5;            // a crown or a strap does both: it tucks the loose hair in where it sits, and its room counts only above its edge
+            var rim = hat == null || (room && !open) ? null : RimOf(hat);
             bool deep = hat != null && hat.earRoom.side > 0;    // comes down over the ears, so tied hair is tucked in too
-            var lips = deep && !room ? LipsOf(hat, rim) : null;
+            var lips = deep && !room ? LipsOf(hat, rim, false) : null;
+            var tops = open ? LipsOf(hat, rim, true) : null;
+            var inside = room ? hat.room : default;
+            if (open) inside.from = hat.hairAbove;
             foreach (var e in equipped)
             {
                 if (!IsNearHat(e.Key) || (changed != SlotId.Hat && changed != e.Key)) continue;
@@ -822,9 +826,17 @@ namespace SDCharacterBuilder
                 if (ears && deep && !hidden)
                     foreach (var r in e.Value.renderers)
                         Remake(e.Value, r, full => HairInside.Cut(full, ModelledPose(r), hat.earRoom));
-                if (!ears && (room || (hat != null && !IsBeard(e.Key) && (deep || IsCutByHat(e.Key)))))      // only a closed helmet cuts beards
+                if (!ears && (room || (hat != null && !IsBeard(e.Key) && (deep || IsCutByHat(e.Key)))) && !(open && IsBeard(e.Key)))      // only a closed helmet cuts beards
                     foreach (var r in e.Value.renderers)
-                        Remake(e.Value, r, full => room ? HairInside.Cut(full, ModelledPose(r), hat.room) : HatFit.Tuck(full, ModelledPose(r), hat.hairAbove, hat.pivot, rim, lips));
+                        Remake(e.Value, r, full =>
+                        {
+                            if (room && !(open && IsCutByHat(e.Key))) return HairInside.Cut(full, ModelledPose(r), inside);
+                            var tucked = HatFit.Tuck(full, ModelledPose(r), hat.hairAbove, hat.pivot, rim, lips, tops);
+                            if (!open) return tucked;
+                            var cut = HairInside.Cut(tucked, ModelledPose(r), inside);
+                            Kill(tucked);
+                            return cut;
+                        });
                 ApplyShapes(e.Key, false);
             }
             GrowHat();
@@ -873,10 +885,10 @@ namespace SDCharacterBuilder
             return HatFit.Rim(UngrownHat(r), ModelledPose(r), hat.hairAbove, hat.pivot);
         }
 
-        float[] LipsOf(ModuleCatalog.Module hat, float[] rim)
+        float[] LipsOf(ModuleCatalog.Module hat, float[] rim, bool above)
         {
             var r = equipped[SlotId.Hat].renderers[0];
-            return HatFit.Lips(UngrownHat(r), rim, ModelledPose(r), hat.hairAbove, hat.pivot);
+            return HatFit.Lips(UngrownHat(r), rim, ModelledPose(r), hat.hairAbove, hat.pivot, above);
         }
 
         Mesh UngrownHat(Renderer r)

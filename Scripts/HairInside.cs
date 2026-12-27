@@ -10,10 +10,12 @@ namespace SDCharacterBuilder
     {
         public Vector3 center;                              // (0, 0.770, 0.037)
         public float side, front, back, top, bottom, n, m;  // 0.210, 0.205, 0.232, 0.240, 0.152, 2.28, 2.38
+        [NonSerialized] public Vector4 from;                // hats open at the top: only what lies above this plane is cut
 
         /// <summary>1 on the wall, more outside.</summary>
         public float Out(Vector3 p)
         {
+            if (Vector3.Dot(from, p) < from.w) return 0;
             p -= center;
             float around = Mathf.Pow(Mathf.Abs(p.x) / side, n) + Mathf.Pow(Mathf.Abs(p.z) / (p.z > 0 ? front : back), n);
             return Mathf.Pow(Mathf.Pow(around, m / n) + Mathf.Pow(Mathf.Abs(p.y) / (p.y < 0 ? bottom : top), m), 1 / m);

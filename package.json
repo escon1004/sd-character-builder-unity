@@ -1,6 +1,6 @@
 {
   "name": "com.bluestargames.sdcharacterbuilder",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "displayName": "SD Character Builder",
   "unity": "6000.5",
   "description": "Build a chibi (SD) character from swappable parts, change its colors and proportions, and save it as a prefab, FBX or GLB. Works in the editor and in your game.",
