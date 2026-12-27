@@ -30,8 +30,9 @@ https://github.com/user-attachments/assets/4a74d999-c7e1-43a3-81fc-a583f8a69865
 
 | | |
 |---|---|
-| ![](Documentation~/images/zh_2_hats.webp) | ![](Documentation~/images/zh_3_eyes.webp) |
-| ![](Documentation~/images/zh_4_ears.webp) | ![](Documentation~/images/zh_5_body.webp) |
+| ![](Documentation~/images/zh_10_outfits.webp) | ![](Documentation~/images/zh_2_hats.webp) |
+| ![](Documentation~/images/zh_3_eyes.webp) | ![](Documentation~/images/zh_4_ears.webp) |
+| ![](Documentation~/images/zh_5_body.webp) | ![](Documentation~/images/zh_11_zombie.webp) |
 | ![](Documentation~/images/zh_9_gear.webp) | ![](Documentation~/images/zh_7_combat.webp) |
 | ![](Documentation~/images/zh_6_motions.webp) | ![](Documentation~/images/zh_8_save.webp) |
 
