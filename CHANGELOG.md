@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.6]
+
+- Fixed: the shoulder guards of the plate armor hung at a slant. They are level now.
+- The full beard is lighter, 899 triangles instead of 2,399, and looks the same.
+
 ## [0.2.5]
 
 - 15 post-apocalyptic outfits with headgear: desert nomads, signal hunters, ruins couriers, scrap mechanics, gang bosses and more. Some have glowing parts.
