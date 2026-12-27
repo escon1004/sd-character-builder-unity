@@ -15,7 +15,7 @@ namespace SDCharacterBuilder
         }
 
         /// <summary>The number of this tool, shown at the bottom left. Keep it the same as on the store page.</summary>
-        public const string Version = "0.2.4";
+        public const string Version = "0.2.5";
 
         const string SaveTab = "저장", FightTab = "전투";
         const float TailYaw = 125f;        // tails are hidden behind the body from the front
@@ -208,11 +208,11 @@ namespace SDCharacterBuilder
             }
         }
 
-        // Korean fits as drawn. Longer words get smaller, or break into two lines, inside buttons and slider rows.
-        static void Fit(Text t)
+        // Korean fits as drawn, except on the cards. Longer words get smaller, or break into two lines, inside buttons and slider rows.
+        static void Fit(Text t, bool card = false)
         {
             if (!t.GetComponentInParent<Button>(true) && t.alignment != TextAnchor.MiddleLeft) return;
-            bool on = Words.Current != Language.Korean;
+            bool on = card || Words.Current != Language.Korean;
             t.resizeTextForBestFit = on;
             t.resizeTextMinSize = 12; t.resizeTextMaxSize = t.fontSize;
             t.horizontalOverflow = on ? HorizontalWrapMode.Wrap : HorizontalWrapMode.Overflow;
@@ -505,6 +505,7 @@ namespace SDCharacterBuilder
         Button Card(RectTransform grid, string label, Texture2D picture, bool selected, Action click)
         {
             var b = Spawn(cardTemplate, grid, label);
+            Fit(b.GetComponentInChildren<Text>(true), true);
             b.image.color = selected ? accent : plain;
             b.GetComponentInChildren<Text>().color = selected ? Color.white : ink;
             var raw = b.GetComponentInChildren<RawImage>();

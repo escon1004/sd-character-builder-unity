@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/4a74d999-c7e1-43a3-81fc-a583f8a69865
 ## Features
 
 - Over 60 hair parts and 26 moustaches and beards, plus eyes, eyebrows, mouths, blush, ears, horns, wings and tails
-- Modern, fantasy and sci-fi outfits with hats, gloves and shoes, and 76 period outfits: Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea and royalty. Hair is tucked in under hats
+- Modern, fantasy and sci-fi outfits with hats, gloves and shoes, and 76 period outfits: Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea and royalty. 15 post-apocalyptic outfits: desert nomads, signal hunters, ruins couriers, scrap mechanics, gang bosses and more. Hair is tucked in under hats
 - Change the colors of hair, eyes, skin and clothes, with a palette or your own color
 - Sliders for body shape, neck, arms, eyes, eyebrows, ears, horns, hair, wings and tails. Clothes follow the body. Muscles can be added
 - Gear for both hands, the back and the waist: 49 weapons, tools and shields from swords, spears and bows to rifles and beam sabers, with sliders for place, angle and size

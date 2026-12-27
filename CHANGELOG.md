@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.5]
+
+- 15 post-apocalyptic outfits with headgear: desert nomads, signal hunters, ruins couriers, scrap mechanics, gang bosses and more. Some have glowing parts.
+- Fixed: long Korean names of parts ran into each other in the app. They get smaller now, as in the other languages.
+
 ## [0.2.4]
 
 - Zombies: one button for pale skin, dead eyes and torn clothes, and four zombie motions.

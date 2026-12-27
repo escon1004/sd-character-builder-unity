@@ -1189,6 +1189,101 @@ GLB로 내보내기|Export as GLB|导出为GLB|GLBで書き出す
 로마 투창|Roman javelin|罗马标枪|ローマの投げ槍
 로마 사각방패|Roman shield|罗马方盾|ローマの大盾
 돌날|Stone blade|石刃|石の刃
+사막 유목민|Desert nomad|沙漠游牧民|砂漠の遊牧民
+사막 유목민 두건|Desert nomad hood|沙漠游牧民兜帽|砂漠の遊牧民のフード
+물지기|Water keeper|守水人|水守り
+물지기 터번|Water keeper turban|守水人缠头巾|水守りのターバン
+모래바람 라이더|Dust rider|沙尘骑手|砂嵐ライダー
+모래바람 라이더 머릿수건|Dust rider headscarf|沙尘骑手头巾|砂嵐ライダーのスカーフ
+유물 사제|Relic priest|遗物祭司|遺物の司祭
+유물 사제 머리띠|Relic priest headband|遗物祭司头环|遺物の司祭のヘッドバンド
+사막 정찰병|Desert scout|沙漠侦察兵|砂漠の斥候
+사막 정찰병 모자|Desert scout hat|沙漠侦察兵帽子|砂漠の斥候の帽子
+신호 사냥꾼|Signal hunter|信号猎人|信号ハンター
+신호 사냥꾼 헤드셋|Signal hunter headset|信号猎人耳机|信号ハンターのヘッドセット
+기계팔 용병|Metal-arm mercenary|机械臂佣兵|機械腕の傭兵
+기계팔 용병 고글|Metal-arm mercenary visor|机械臂佣兵护目镜|機械腕の傭兵のバイザー
+거리의 의무관|Street medic|街头医官|街の衛生兵
+거리의 의무관 두건|Street medic hood|街头医官兜帽|街の衛生兵のフード
+폐허 배달꾼|Ruins courier|废墟快递员|廃墟の配達人
+폐허 배달꾼 헬멧|Ruins courier helmet|废墟快递员头盔|廃墟の配達人のヘルメット
+폐허 해커|Ruins hacker|废墟黑客|廃墟のハッカー
+폐허 해커 후드|Ruins hacker hood|废墟黑客兜帽|廃墟のハッカーのフード
+황무지 운전사|Wasteland driver|荒野司机|荒野の運転手
+황무지 운전사 고글|Wasteland driver goggles|荒野司机护目镜|荒野の運転手のゴーグル
+마을 경비|Town guard|村镇守卫|村の警備兵
+마을 경비 투구|Town guard helmet|村镇守卫头盔|村の警備兵の兜
+고철 정비사|Scrap mechanic|废铁机械师|スクラップ整備士
+고철 정비사 용접 가면|Scrap mechanic welding mask|废铁机械师焊接面罩|スクラップ整備士の溶接面
+황무지 바이커|Wasteland biker|荒野机车手|荒野のバイカー
+황무지 바이커 헬멧|Wasteland biker helmet|荒野机车手头盔|荒野のバイカーのヘルメット
+무리의 두목|Gang boss|帮派头目|一味の頭目
+무리의 두목 왕관|Gang boss crown|帮派头目王冠|一味の頭目の王冠
+마스크와 누비 선|Mask and quilting|面罩和绗缝线|マスクとキルト線
+허리띠와 누비 선|Belt and quilting|腰带和绗缝线|ベルトとキルト線
+팔에 감은 천|Arm wraps|缠臂布|腕の巻き布
+물통과 선|Water tank and trim|水箱和镶边|水タンクと縁取り
+목도리|Scarf|围巾|マフラー
+허리띠와 계기|Belt and gauge|腰带和仪表|ベルトと計器
+태양광 판 테두리|Solar panel frame|太阳能板边框|ソーラーパネルの枠
+태양광 판|Solar panel|太阳能板|ソーラーパネル
+허리띠와 가방|Belt and bag|腰带和包|ベルトとバッグ
+가죽 판|Leather plates|皮甲片|革の当て板
+팔 띠|Arm bands|臂带|腕の帯
+머릿수건|Headscarf|头巾|スカーフ
+고글|Goggles|护目镜|ゴーグル
+놋쇠 깃|Brass collar|黄铜领|真鍮の襟
+목도리와 담요|Scarf and blanket|围巾和毯子|マフラーと毛布
+배낭과 고리|Pack and rings|背包和扣环|リュックと留め具
+손목 장치|Wrist device|腕部装置|腕の端末
+안감과 주름|Lining and folds|里衬和褶皱|裏地としわ
+덧댄 천|Patches|补丁|当て布
+목도리와 무전기 판|Scarf and radio panel|围巾和电台面板|マフラーと無線機の板
+코트|Coat|大衣|コート
+속옷과 안감|Undershirt and lining|内衣和里衬|インナーと裏地
+기계팔|Mechanical arm|机械臂|機械の腕
+관절|Joints|关节|関節
+방호복|Protective suit|防护服|防護服
+마스크와 허리띠|Mask and belt|面罩和腰带|マスクとベルト
+약병|Vials|药瓶|薬瓶
+단과 주머니 선|Hem and pocket lines|下摆和口袋线|裾とポケットの線
+가방과 끈|Bag and straps|背包和背带|バッグとベルト
+버클과 이름표|Buckles and tags|搭扣和标签|バックルとタグ
+무릎 보호대|Knee pads|护膝|膝当て
+주머니 덮개|Pocket flaps|口袋盖|ポケットの蓋
+긁힌 자국|Scratches|划痕|引っかき傷
+지퍼와 쇠 장식|Zipper and metal|拉链和金属件|ジッパーと金具
+허벅지 띠|Thigh straps|大腿绑带|太ももの帯
+해진 자국|Frayed marks|磨破痕迹|擦り切れ
+마스크와 안감|Mask and lining|面罩和里衬|マスクと裏地
+가죽 재킷|Leather jacket|皮夹克|革ジャケット
+어깨 가죽 띠|Leather shoulder strap|肩部皮带|肩の革帯
+사슬과 버클|Chain and buckle|链条和搭扣|鎖とバックル
+무릎 가죽|Leather knee patches|膝部皮革|膝の革
+팔 보호대|Arm guards|护臂|腕当て
+쇠 앞코|Steel toe caps|钢鞋头|鉄のつま先
+고글 테|Goggle frames|护目镜框|ゴーグルの枠
+등불과 징|Lantern and studs|提灯和铆钉|ランタンと鋲
+표지판 갑옷|Road sign armor|路牌铠甲|標識の鎧
+밧줄|Rope|绳子|縄
+밧줄 꼬임|Rope strands|绳股|縄のより目
+녹|Rust|锈迹|錆
+작업복|Overalls|工装|作業着
+끈과 선|Straps and lines|绑带和线|ベルトと線
+공구와 덧댄 천|Tools and patches|工具和补丁|工具と当て布
+공구 주머니|Tool pouch|工具包|工具袋
+용접 가면|Welding mask|焊接面罩|溶接面
+끈과 안쪽|Strap and inside|绑带和内侧|ベルトと内側
+창 테두리|Window frame|视窗边框|窓の枠
+안감과 지퍼|Lining and zipper|里衬和拉链|裏地とジッパー
+털 깃|Fur collar|毛领|毛皮の襟
+쇠 장식|Metal trim|金属装饰|金具
+안쪽과 녹|Inside and rust|内侧和锈迹|内側と錆
+볏과 등|Crest and lamp|冠饰和灯|とさかとランプ
+등 유리|Lamp glass|灯罩玻璃|ランプのガラス
+털 깃과 톱니|Fur collar and gears|毛领和齿轮|毛皮の襟と歯車
+팔과 어깨 보호대|Arm and shoulder guards|护臂和护肩|腕と肩の当て板
+손등 쇠판|Hand plates|手背铁板|手の甲の鉄板
 ";
     }
 }

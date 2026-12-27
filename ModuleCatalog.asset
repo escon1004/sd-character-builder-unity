@@ -12875,6 +12875,835 @@ MonoBehaviour:
         bottom: 0
         n: 0
         m: 0
+    - id: PA_01_Nomad_Feet
+      label: "\uC0AC\uB9C9 \uC720\uBAA9\uBBFC"
+      prefab: {fileID: 919132149155446097, guid: 9be387e9d6610ab4a9fd6e3bb211fe2c, type: 3}
+      thumbnail: {fileID: 2800000, guid: dd11ee70602107248b0fdecfb126637e, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.168
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC2E0\uBC1C"
+      - material: ClothSub
+        label: "\uAC10\uAC1C \uCC9C"
+      - material: ClothAccent
+        label: "\uAC10\uAC1C \uC904"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_02_WaterKeeper_Feet
+      label: "\uBB3C\uC9C0\uAE30"
+      prefab: {fileID: 919132149155446097, guid: 41a4470c0383e0e448f8096e8fa8a80a, type: 3}
+      thumbnail: {fileID: 2800000, guid: c6d9092b729cf5f49abc85822dc9fd5d, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.182
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uAC10\uAC1C \uCC9C"
+      - material: ClothSub
+        label: "\uC2E0\uBC1C"
+      - material: ClothAccent
+        label: "\uAC10\uAC1C \uC904"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_03_DustRider_Feet
+      label: "\uBAA8\uB798\uBC14\uB78C \uB77C\uC774\uB354"
+      prefab: {fileID: 919132149155446097, guid: 05ca806158bfbc749b5ce713330a7749, type: 3}
+      thumbnail: {fileID: 2800000, guid: 61d39e72b8d59014daa02f4539421fc6, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.192
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uC815\uAC15\uC774\uBC1B\uC774"
+      - material: ClothAccent
+        label: "\uC9D5"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_04_RelicPriestess_Feet
+      label: "\uC720\uBB3C \uC0AC\uC81C"
+      prefab: {fileID: 919132149155446097, guid: 8c1090e444568c24da52d50d14107dd7, type: 3}
+      thumbnail: {fileID: 2800000, guid: 7c143caba39ed08408e2472a39905137, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.134
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_05_Scout_Feet
+      label: "\uC0AC\uB9C9 \uC815\uCC30\uBCD1"
+      prefab: {fileID: 919132149155446097, guid: 010a0ea947bc1f146a211ca305243dc0, type: 3}
+      thumbnail: {fileID: 2800000, guid: fa79911cac1b9384d9b90e2a2faf5ab9, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.192
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uAC10\uAC1C \uCC9C"
+      - material: ClothAccent
+        label: "\uAC10\uAC1C \uC904"
+      - material: ClothExtra
+        label: "\uBC11\uCC3D"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_06_SignalHunter_Feet
+      label: "\uC2E0\uD638 \uC0AC\uB0E5\uAFBC"
+      prefab: {fileID: 919132149155446097, guid: e81253607f1c2c244871797441c0eab3, type: 3}
+      thumbnail: {fileID: 2800000, guid: 82f502c3fd075a942b9f3f792a958968, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.176
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_07_Mercenary_Feet
+      label: "\uAE30\uACC4\uD314 \uC6A9\uBCD1"
+      prefab: {fileID: 919132149155446097, guid: 4c341d94199896f40ad3a00ab1a46a1d, type: 3}
+      thumbnail: {fileID: 2800000, guid: e10f284935792eb4b87a4bb7f03eb17c, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.18
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uB048"
+      - material: ClothAccent
+        label: "\uBC84\uD074"
+      - material: ClothExtra
+        label: "\uBC11\uCC3D"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_08_StreetMedic_Feet
+      label: "\uAC70\uB9AC\uC758 \uC758\uBB34\uAD00"
+      prefab: {fileID: 919132149155446097, guid: 78dd69d5b742a54489dfe2598da8d094, type: 3}
+      thumbnail: {fileID: 2800000, guid: 313e6fbca4eac304780b1f96c8196e15, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.186
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_09_Courier_Feet
+      label: "\uD3D0\uD5C8 \uBC30\uB2EC\uAFBC"
+      prefab: {fileID: 919132149155446097, guid: 468983bf9ff80db49b9b0d5e5efa8127, type: 3}
+      thumbnail: {fileID: 2800000, guid: b7f2ca996056bb040acd1c2281feeb91, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.164
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      - material: ClothAccent
+        label: "\uB048"
+      - material: ClothExtra
+        label: "\uBC84\uD074"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_10_RuinHacker_Feet
+      label: "\uD3D0\uD5C8 \uD574\uCEE4"
+      prefab: {fileID: 919132149155446097, guid: a6b248e46986b45488bcebb79aae0ee9, type: 3}
+      thumbnail: {fileID: 2800000, guid: 0e8d546e1b2139542a3a8f54ba4e7a3e, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.172
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      - material: ClothAccent
+        label: "\uBC84\uD074"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_11_Driver_Feet
+      label: "\uD669\uBB34\uC9C0 \uC6B4\uC804\uC0AC"
+      prefab: {fileID: 919132149155446097, guid: 5683fbb07af9a7b478cd57c9e43d276f, type: 3}
+      thumbnail: {fileID: 2800000, guid: 156bb8ae6b19fdd43bce407a625fb5a9, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.178
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uC1E0 \uC55E\uCF54"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_12_Guard_Feet
+      label: "\uB9C8\uC744 \uACBD\uBE44"
+      prefab: {fileID: 919132149155446097, guid: 1be7ae29328b72c44968119f468b74c8, type: 3}
+      thumbnail: {fileID: 2800000, guid: 26b7a1321b38ec240bb9ef0c03bf75fa, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.185
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_13_Mechanic_Feet
+      label: "\uACE0\uCCA0 \uC815\uBE44\uC0AC"
+      prefab: {fileID: 919132149155446097, guid: 935ae44606f17fe43b1e10abbd23cb2b, type: 3}
+      thumbnail: {fileID: 2800000, guid: 6115aba64d3b88c4aa21c95e88b64d63, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.146
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      - material: ClothAccent
+        label: "\uC1E0 \uC55E\uCF54"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_14_Biker_Feet
+      label: "\uD669\uBB34\uC9C0 \uBC14\uC774\uCEE4"
+      prefab: {fileID: 919132149155446097, guid: c499cca7f68626a4884982d7ee517515, type: 3}
+      thumbnail: {fileID: 2800000, guid: b7bc28fd46f580247b91495997dc8578, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.185
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      - material: ClothAccent
+        label: "\uC815\uAC15\uC774\uBC1B\uC774"
+      - material: ClothExtra
+        label: "\uB179"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_15_Chief_Feet
+      label: "\uBB34\uB9AC\uC758 \uB450\uBAA9"
+      prefab: {fileID: 919132149155446097, guid: c8eab318bab2d9049a767d3a52076e27, type: 3}
+      thumbnail: {fileID: 2800000, guid: 23f269fd9cb2ff446a5dc0801b8cf737, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0.012
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: -1
+        top: 0.122
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uD654"
+      - material: ClothSub
+        label: "\uBC11\uCC3D"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
   - id: 18
     label: "\uC0C1\uC758"
     optional: 1
@@ -19021,6 +19850,1033 @@ MonoBehaviour:
         bottom: 0
         n: 0
         m: 0
+    - id: PA_01_Nomad_Upper
+      label: "\uC0AC\uB9C9 \uC720\uBAA9\uBBFC"
+      prefab: {fileID: 919132149155446097, guid: 60c909f0946e1904cb6803dd4bb6d33f, type: 3}
+      thumbnail: {fileID: 2800000, guid: 2528e4872b2655a40a042d9055df738b, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.625
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.2
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.2
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uB9DD\uD1A0"
+      - material: ClothSub
+        label: "\uC548\uCABD \uC288\uD2B8"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uB9C8\uC2A4\uD06C\uC640 \uB204\uBE44 \uC120"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_02_WaterKeeper_Upper
+      label: "\uBB3C\uC9C0\uAE30"
+      prefab: {fileID: 919132149155446097, guid: 58b183c1761665f4f99a3fcedd2061ec, type: 3}
+      thumbnail: {fileID: 2800000, guid: 1346b0f5494407a4682a2e4f940c00d3, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.25
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.25
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uAC89\uC637"
+      - material: ClothSub
+        label: "\uC18D\uC637"
+      - material: ClothAccent
+        label: "\uBB3C\uD1B5\uACFC \uC120"
+      - material: ClothExtra
+        label: "\uBAA9\uB3C4\uB9AC"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_03_DustRider_Upper
+      label: "\uBAA8\uB798\uBC14\uB78C \uB77C\uC774\uB354"
+      prefab: {fileID: 919132149155446097, guid: ca474da8689f92a4890b7f0568350d77, type: 3}
+      thumbnail: {fileID: 2800000, guid: 9254060b924871d4e95b7e48ee429c8a, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.222
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.222
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uB9DD\uD1A0"
+      - material: ClothSub
+        label: "\uC18D\uC637"
+      - material: ClothAccent
+        label: "\uD0DC\uC591\uAD11 \uD310 \uD14C\uB450\uB9AC"
+      - material: ClothExtra
+        label: "\uD0DC\uC591\uAD11 \uD310"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_04_RelicPriestess_Upper
+      label: "\uC720\uBB3C \uC0AC\uC81C"
+      prefab: {fileID: 919132149155446097, guid: 1ffaac3c11b8ce342836962697d85b3d, type: 3}
+      thumbnail: {fileID: 2800000, guid: 77835198ae23ca6478d83d9d32bee287, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.258
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.258
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uAC89\uC637"
+      - material: ClothSub
+        label: "\uC548\uAC10"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uB18B\uC1E0 \uAE43"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_05_Scout_Upper
+      label: "\uC0AC\uB9C9 \uC815\uCC30\uBCD1"
+      prefab: {fileID: 919132149155446097, guid: 96ac4311cf115f24d9488ca811943b0f, type: 3}
+      thumbnail: {fileID: 2800000, guid: bfe43f5a76474b34da556c91ced934f4, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.216
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.216
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC717\uC637"
+      - material: ClothSub
+        label: "\uAC00\uC8FD \uB760"
+      - material: ClothAccent
+        label: "\uBAA9\uB3C4\uB9AC\uC640 \uB2F4\uC694"
+      - material: ClothExtra
+        label: "\uBC30\uB0AD\uACFC \uACE0\uB9AC"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_06_SignalHunter_Upper
+      label: "\uC2E0\uD638 \uC0AC\uB0E5\uAFBC"
+      prefab: {fileID: 919132149155446097, guid: 6e77cf1206aeed946a83f3250a58ef7d, type: 3}
+      thumbnail: {fileID: 2800000, guid: ad9b4e5122773394eb521ea79b67da8e, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.222
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.222
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7AC\uD0B7"
+      - material: ClothSub
+        label: "\uC548\uCABD \uC288\uD2B8"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uBAA9\uB3C4\uB9AC\uC640 \uBB34\uC804\uAE30 \uD310"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_07_Mercenary_Upper
+      label: "\uAE30\uACC4\uD314 \uC6A9\uBCD1"
+      prefab: {fileID: 919132149155446097, guid: ab51df2ec6882034ab8962566f7bfe03, type: 3}
+      thumbnail: {fileID: 2800000, guid: b2ba2e22f4a03b1418c81de6c48ece9e, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.262
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.262
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uCF54\uD2B8"
+      - material: ClothSub
+        label: "\uC18D\uC637\uACFC \uC548\uAC10"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uAE30\uACC4\uD314"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_08_StreetMedic_Upper
+      label: "\uAC70\uB9AC\uC758 \uC758\uBB34\uAD00"
+      prefab: {fileID: 919132149155446097, guid: dc775c22719bd5d45ba2e53ddb356de6, type: 3}
+      thumbnail: {fileID: 2800000, guid: ad6cf199daf634f4a8b7d33a0ea38209, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.205
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.205
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uBC29\uD638\uBCF5"
+      - material: ClothSub
+        label: "\uB9C8\uC2A4\uD06C\uC640 \uD5C8\uB9AC\uB760"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uC57D\uBCD1"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_09_Courier_Upper
+      label: "\uD3D0\uD5C8 \uBC30\uB2EC\uAFBC"
+      prefab: {fileID: 919132149155446097, guid: 60de8942372a3034186243bf3e6d2a2c, type: 3}
+      thumbnail: {fileID: 2800000, guid: efec48e974b3c96438864c990acfe2e4, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.258
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.258
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7AC\uD0B7"
+      - material: ClothSub
+        label: "\uAC00\uBC29\uACFC \uB048"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uBC84\uD074\uACFC \uC774\uB984\uD45C"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_10_RuinHacker_Upper
+      label: "\uD3D0\uD5C8 \uD574\uCEE4"
+      prefab: {fileID: 919132149155446097, guid: f944ad2a8164b0a42bc8185226f9c9f1, type: 3}
+      thumbnail: {fileID: 2800000, guid: 6e053774a6768564c9cffa63d897b0f6, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.258
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.258
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7AC\uD0B7"
+      - material: ClothSub
+        label: "\uAC00\uBC29\uACFC \uB048"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uC9C0\uD37C\uC640 \uC1E0 \uC7A5\uC2DD"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_11_Driver_Upper
+      label: "\uD669\uBB34\uC9C0 \uC6B4\uC804\uC0AC"
+      prefab: {fileID: 919132149155446097, guid: 7f8a7fcc0026d6b4cabc5a41b2cf9dad, type: 3}
+      thumbnail: {fileID: 2800000, guid: df7dbe7b2a729ca4cbe680f165d4b092, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uAC00\uC8FD \uC7AC\uD0B7"
+      - material: ClothSub
+        label: "\uBAA9\uB3C4\uB9AC"
+      - material: ClothAccent
+        label: "\uC9C0\uD37C\uC640 \uC1E0 \uC7A5\uC2DD"
+      - material: ClothExtra
+        label: "\uC5B4\uAE68 \uAC00\uC8FD \uB760"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_12_Guard_Upper
+      label: "\uB9C8\uC744 \uACBD\uBE44"
+      prefab: {fileID: 919132149155446097, guid: 409734e65f854ae4a92227f44fbbc56c, type: 3}
+      thumbnail: {fileID: 2800000, guid: 44a8325cadbda6542bf2d6cb19c40eee, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.218
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.218
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC717\uC637"
+      - material: ClothSub
+        label: "\uB4F1\uBD88\uACFC \uC9D5"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uD45C\uC9C0\uD310 \uAC11\uC637"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_13_Mechanic_Upper
+      label: "\uACE0\uCCA0 \uC815\uBE44\uC0AC"
+      prefab: {fileID: 919132149155446097, guid: d939aa6193719ff48969f45b93f44f3a, type: 3}
+      thumbnail: {fileID: 2800000, guid: d9ecc9a1b4f55a94b8f7f9a4364c0d5e, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.218
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.218
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC791\uC5C5\uBCF5"
+      - material: ClothSub
+        label: "\uB048\uACFC \uC120"
+      - material: ClothAccent
+        label: "\uC1E0\uD310"
+      - material: ClothExtra
+        label: "\uC904\uBB34\uB2AC"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_14_Biker_Upper
+      label: "\uD669\uBB34\uC9C0 \uBC14\uC774\uCEE4"
+      prefab: {fileID: 919132149155446097, guid: 5426dc190461fcf44bbc17da4c1da7ee, type: 3}
+      thumbnail: {fileID: 2800000, guid: c03d76811e3809b4da31e7301eb0c22e, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.218
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.218
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uAC00\uC8FD \uC7AC\uD0B7"
+      - material: ClothSub
+        label: "\uC548\uAC10\uACFC \uC9C0\uD37C"
+      - material: ClothAccent
+        label: "\uD138 \uAE43"
+      - material: ClothExtra
+        label: "\uC1E0 \uC7A5\uC2DD"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_15_Chief_Upper
+      label: "\uBB34\uB9AC\uC758 \uB450\uBAA9"
+      prefab: {fileID: 919132149155446097, guid: ee2c0480e74e7c94fb992fd5025223c8, type: 3}
+      thumbnail: {fileID: 2800000, guid: 11ab7585f49ef1e4e9cbd7e6320ecfc1, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.12
+        bottom: 0.418
+        top: 0.63
+      - sideMin: 0.042
+        sideMax: 0.12
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.042
+        sideMax: 0.205
+        bottom: 0.55
+        top: 9
+      - sideMin: 0.075
+        sideMax: 0.205
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uCF54\uD2B8"
+      - material: ClothSub
+        label: "\uC18D\uC637\uACFC \uD5C8\uB9AC\uB760"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uD138 \uAE43\uACFC \uD1B1\uB2C8"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
   - id: 19
     label: "\uD558\uC758"
     optional: 1
@@ -24543,6 +26399,843 @@ MonoBehaviour:
         bottom: 0
         n: 0
         m: 0
+    - id: PA_01_Nomad_Lower
+      label: "\uC0AC\uB9C9 \uC720\uBAA9\uBBFC"
+      prefab: {fileID: 919132149155446097, guid: c87196769bcfcc5418181c921d9606e3, type: 3}
+      thumbnail: {fileID: 2800000, guid: b784725d5797f0741a3f2a75730e8bbf, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.155
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uD5C8\uB9AC\uB760\uC640 \uB204\uBE44 \uC120"
+      - material: ClothAccent
+        label: "\uBC84\uD074"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_02_WaterKeeper_Lower
+      label: "\uBB3C\uC9C0\uAE30"
+      prefab: {fileID: 919132149155446097, guid: 0aadd7e478cbcdc4d98c2557d5d2165c, type: 3}
+      thumbnail: {fileID: 2800000, guid: ec3dfe3304d3556428146eb59cbb6864, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.152
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uAC89\uC637 \uC790\uB77D"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uD5C8\uB9AC\uB760\uC640 \uACC4\uAE30"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_03_DustRider_Lower
+      label: "\uBAA8\uB798\uBC14\uB78C \uB77C\uC774\uB354"
+      prefab: {fileID: 919132149155446097, guid: 228467916528a1548a2d6c9393be8162, type: 3}
+      thumbnail: {fileID: 2800000, guid: 2565f411522625f418fad148e44e6ed4, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.163
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uD5C8\uB9AC\uB760\uC640 \uAC00\uBC29"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uBC84\uD074"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_04_RelicPriestess_Lower
+      label: "\uC720\uBB3C \uC0AC\uC81C"
+      prefab: {fileID: 919132149155446097, guid: 221f9a4759b813143ad8b25e4f68e04b, type: 3}
+      thumbnail: {fileID: 2800000, guid: a26e273b52da31f4db9c2accf7ec6c13, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.098
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_05_Scout_Lower
+      label: "\uC0AC\uB9C9 \uC815\uCC30\uBCD1"
+      prefab: {fileID: 919132149155446097, guid: d85513c967073564781631ffeb0b0a76, type: 3}
+      thumbnail: {fileID: 2800000, guid: c42f2b4c605058e43bb610c8e9aad4e6, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.163
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uC637\uC790\uB77D"
+      - material: ClothAccent
+        label: "\uBC84\uD074"
+      - material: ClothExtra
+        label: "\uD5C8\uB9AC\uB760"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_06_SignalHunter_Lower
+      label: "\uC2E0\uD638 \uC0AC\uB0E5\uAFBC"
+      prefab: {fileID: 919132149155446097, guid: 8c49e133968fa71429ebb20817422bc5, type: 3}
+      thumbnail: {fileID: 2800000, guid: 3abc5e96d597efe44b9f6d4e35671131, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.142
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uC548\uCABD \uC288\uD2B8"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uC548\uAC10\uACFC \uC8FC\uB984"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_07_Mercenary_Lower
+      label: "\uAE30\uACC4\uD314 \uC6A9\uBCD1"
+      prefab: {fileID: 919132149155446097, guid: 0b3959a4b7bbf8c4a8b0b0eeeb64e2ed, type: 3}
+      thumbnail: {fileID: 2800000, guid: 741278ce5c4135b4e86b2cbeee1f1df5, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.155
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uD5C8\uB9AC\uB760\uC640 \uC120"
+      - material: ClothAccent
+        label: "\uBC84\uD074"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_08_StreetMedic_Lower
+      label: "\uAC70\uB9AC\uC758 \uC758\uBB34\uAD00"
+      prefab: {fileID: 919132149155446097, guid: 0377b2e7287952c4c95db4958956f1a1, type: 3}
+      thumbnail: {fileID: 2800000, guid: 63a8264e4ceb49a46a4adf812249444c, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.154
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC29\uD638\uBCF5"
+      - material: ClothSub
+        label: "\uC5BC\uB8E9"
+      - material: ClothAccent
+        label: "\uB2E8\uACFC \uC8FC\uBA38\uB2C8 \uC120"
+      - material: ClothExtra
+        label: "\uBC14\uC9C0"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_09_Courier_Lower
+      label: "\uD3D0\uD5C8 \uBC30\uB2EC\uAFBC"
+      prefab: {fileID: 919132149155446097, guid: 570bdafbe17b64742a6a3705df273e37, type: 3}
+      thumbnail: {fileID: 2800000, guid: c7c6926dd75d4f44ca1f04f128d9609e, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.15
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uBB34\uB98E \uBCF4\uD638\uB300"
+      - material: ClothAccent
+        label: "\uC9D5"
+      - material: ClothExtra
+        label: "\uC8FC\uBA38\uB2C8 \uB36E\uAC1C"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_10_RuinHacker_Lower
+      label: "\uD3D0\uD5C8 \uD574\uCEE4"
+      prefab: {fileID: 919132149155446097, guid: 48be378c96ea80a4d87b220668d7c73e, type: 3}
+      thumbnail: {fileID: 2800000, guid: 815e95601796ccf40afc905b733f9150, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.154
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uD5C8\uBC85\uC9C0 \uB760"
+      - material: ClothAccent
+        label: "\uD574\uC9C4 \uC790\uAD6D"
+      - material: ClothExtra
+        label: "\uBC84\uD074"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_11_Driver_Lower
+      label: "\uD669\uBB34\uC9C0 \uC6B4\uC804\uC0AC"
+      prefab: {fileID: 919132149155446097, guid: cc81b34688685c94f93e06c5e8b520d1, type: 3}
+      thumbnail: {fileID: 2800000, guid: 8b5380e7b20dcc74b8ebe799fc9fdb91, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.155
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uD5C8\uB9AC\uB760\uC640 \uC120"
+      - material: ClothAccent
+        label: "\uC0AC\uC2AC\uACFC \uBC84\uD074"
+      - material: ClothExtra
+        label: "\uBB34\uB98E \uAC00\uC8FD"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_12_Guard_Lower
+      label: "\uB9C8\uC744 \uACBD\uBE44"
+      prefab: {fileID: 919132149155446097, guid: a47da66d2f4dbcd4484f3c2b5a751a56, type: 3}
+      thumbnail: {fileID: 2800000, guid: 465b02e4901441147834603f4da28e6a, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.155
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uAC89\uC637 \uC790\uB77D"
+      - material: ClothAccent
+        label: "\uBC27\uC904"
+      - material: ClothExtra
+        label: "\uBC27\uC904 \uAF2C\uC784"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_13_Mechanic_Lower
+      label: "\uACE0\uCCA0 \uC815\uBE44\uC0AC"
+      prefab: {fileID: 919132149155446097, guid: d076247d0bffd9e4a8a1b5fcb630486b, type: 3}
+      thumbnail: {fileID: 2800000, guid: e7b3af5cbdbd44c4c94f3b8f8906dffe, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.141
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC791\uC5C5\uBCF5"
+      - material: ClothSub
+        label: "\uD5C8\uB9AC\uB760"
+      - material: ClothAccent
+        label: "\uACF5\uAD6C\uC640 \uB367\uB304 \uCC9C"
+      - material: ClothExtra
+        label: "\uACF5\uAD6C \uC8FC\uBA38\uB2C8"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_14_Biker_Lower
+      label: "\uD669\uBB34\uC9C0 \uBC14\uC774\uCEE4"
+      prefab: {fileID: 919132149155446097, guid: 6d589d081cb79154d91b1011c5f80de1, type: 3}
+      thumbnail: {fileID: 2800000, guid: 7dee536386240a74cb61e6aa7041dc84, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.155
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0.444
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      - material: ClothSub
+        label: "\uD5C8\uB9AC\uB760"
+      - material: ClothAccent
+        label: "\uC0AC\uC2AC\uACFC \uBC84\uD074"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_15_Chief_Lower
+      label: "\uBB34\uB9AC\uC758 \uB450\uBAA9"
+      prefab: {fileID: 919132149155446097, guid: e6a95101c520a1d4691bb59c77d2ad8f, type: 3}
+      thumbnail: {fileID: 2800000, guid: 3b941d5518c847340ab3a73d51751c74, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0
+        sideMax: 0.16
+        bottom: 0.1
+        top: 0.445
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uBC14\uC9C0"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
   - id: 20
     label: "\uC7A5\uAC11"
     optional: 1
@@ -25104,6 +27797,603 @@ MonoBehaviour:
       colorNames:
       - material: ClothMain
         label: "\uC7A5\uAC11"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_01_Nomad_Hands
+      label: "\uC0AC\uB9C9 \uC720\uBAA9\uBBFC"
+      prefab: {fileID: 919132149155446097, guid: 7258fc499c545c64fb05bbddbc9d0677, type: 3}
+      thumbnail: {fileID: 2800000, guid: 9639b6ceb86f56b40946ada64eb7dba7, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.19
+        sideMax: 0.3
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uD314\uC5D0 \uAC10\uC740 \uCC9C"
+      - material: ClothSub
+        label: "\uC7A5\uAC11"
+      - material: ClothAccent
+        label: "\uAC10\uC740 \uC120"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_03_DustRider_Hands
+      label: "\uBAA8\uB798\uBC14\uB78C \uB77C\uC774\uB354"
+      prefab: {fileID: 919132149155446097, guid: 59f0ca593dcf0c74e911197f2bb1ca1b, type: 3}
+      thumbnail: {fileID: 2800000, guid: 2ebe6bc938a14b84694127dd5857f56c, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.19
+        sideMax: 0.3
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uAC11"
+      - material: ClothSub
+        label: "\uAC00\uC8FD \uD310"
+      - material: ClothAccent
+        label: "\uD314 \uB760"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_05_Scout_Hands
+      label: "\uC0AC\uB9C9 \uC815\uCC30\uBCD1"
+      prefab: {fileID: 919132149155446097, guid: 12ba7a5c4ea15be4cb355e3095c48fe2, type: 3}
+      thumbnail: {fileID: 2800000, guid: e61a23f75f29fc54cbaa0a832fd3835b, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.2
+        sideMax: 9
+        bottom: 0
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uAC11"
+      - material: ClothSub
+        label: "\uC190\uBAA9 \uC7A5\uCE58"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uC190\uBAA9 \uB048"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_06_SignalHunter_Hands
+      label: "\uC2E0\uD638 \uC0AC\uB0E5\uAFBC"
+      prefab: {fileID: 919132149155446097, guid: 676d7e7b2a4cc4242ac5ce32e83dfdef, type: 3}
+      thumbnail: {fileID: 2800000, guid: f3fe2030373c59841b304b442fc0f253, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.2
+        sideMax: 0.3
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uAC11"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_07_Mercenary_Hands
+      label: "\uAE30\uACC4\uD314 \uC6A9\uBCD1"
+      prefab: {fileID: 919132149155446097, guid: 0898dce7f756ce448869c870a26a540d, type: 3}
+      thumbnail: {fileID: 2800000, guid: 4957ff6a3b649514d8461236b8b67b2b, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uAE30\uACC4\uD314"
+      - material: ClothSub
+        label: "\uAD00\uC808"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_08_StreetMedic_Hands
+      label: "\uAC70\uB9AC\uC758 \uC758\uBB34\uAD00"
+      prefab: {fileID: 919132149155446097, guid: ba46854b22a81414595c2003819ce769, type: 3}
+      thumbnail: {fileID: 2800000, guid: 79419f1d65589c148aa93d156fc31044, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.19
+        sideMax: 9
+        bottom: 0
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uAC11"
+      - material: ClothSub
+        label: "\uC548\uAC10"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_11_Driver_Hands
+      label: "\uD669\uBB34\uC9C0 \uC6B4\uC804\uC0AC"
+      prefab: {fileID: 919132149155446097, guid: 657dd07dcd1891d4ab1f92b04db5b490, type: 3}
+      thumbnail: {fileID: 2800000, guid: 1f90229394f68a54b9e49a4bb3667a34, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.205
+        sideMax: 0.3
+        bottom: 0.5
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uD314 \uBCF4\uD638\uB300"
+      - material: ClothSub
+        label: "\uC7A5\uAC11"
+      - material: ClothAccent
+        label: "\uBC14\uB290\uC9C8 \uC120"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_12_Guard_Hands
+      label: "\uB9C8\uC744 \uACBD\uBE44"
+      prefab: {fileID: 919132149155446097, guid: 966743475eefb7a46bdcdb6d6ecc3f3b, type: 3}
+      thumbnail: {fileID: 2800000, guid: 0dc6d94258a8545489a00f10bab8d075, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.207
+        sideMax: 9
+        bottom: 0
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uAC11"
+      - material: ClothSub
+        label: "\uC548\uAC10"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_13_Mechanic_Hands
+      label: "\uACE0\uCCA0 \uC815\uBE44\uC0AC"
+      prefab: {fileID: 919132149155446097, guid: 9889d802594758d41920987dbfeca41a, type: 3}
+      thumbnail: {fileID: 2800000, guid: 3dd61bd4d88836e4883ae2a6a2e0ed94, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.207
+        sideMax: 9
+        bottom: 0
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uAC11"
+      - material: ClothSub
+        label: "\uC190\uBAA9 \uC7A5\uCE58"
+      - material: ClothAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: ClothExtra
+        label: "\uC190\uBAA9 \uB048"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_14_Biker_Hands
+      label: "\uD669\uBB34\uC9C0 \uBC14\uC774\uCEE4"
+      prefab: {fileID: 919132149155446097, guid: 011aa791006070c4a8f65fce447e7670, type: 3}
+      thumbnail: {fileID: 2800000, guid: c99c89c4efde7c046b41ec4179275aef, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.207
+        sideMax: 9
+        bottom: 0
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uC7A5\uAC11"
+      - material: ClothSub
+        label: "\uC5B4\uB450\uC6B4 \uC120"
+      hideModules: []
+      hairAbove: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0, z: 0}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: PA_15_Chief_Hands
+      label: "\uBB34\uB9AC\uC758 \uB450\uBAA9"
+      prefab: {fileID: 919132149155446097, guid: a8726b1f1b2c21042adc4b8e6895ab64, type: 3}
+      thumbnail: {fileID: 2800000, guid: 94d14630393ed4742bdb991440fab0de, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides:
+      - sideMin: 0.192
+        sideMax: 9
+        bottom: 0
+        top: 9
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: ClothMain
+        label: "\uD314\uACFC \uC5B4\uAE68 \uBCF4\uD638\uB300"
+      - material: ClothSub
+        label: "\uC7A5\uAC11"
+      - material: ClothAccent
+        label: "\uC190\uB4F1 \uC1E0\uD310"
+      - material: ClothExtra
+        label: "\uB179"
       hideModules: []
       hairAbove: {x: 0, y: 0, z: 0, w: 0}
       pivot: {x: 0, y: 0, z: 0}
@@ -29733,6 +33023,1065 @@ MonoBehaviour:
         label: "\uAE08 \uBA38\uB9AC\uB760"
       - material: HatSub
         label: "\uBCF4\uC11D"
+      hideModules: []
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Hat_PA_01_Nomad
+      label: "\uC0AC\uB9C9 \uC720\uBAA9\uBBFC \uB450\uAC74"
+      prefab: {fileID: 919132149155446097, guid: d2162757678d8a94ebe7500bd1474db7, type: 3}
+      thumbnail: {fileID: 2800000, guid: dba2b6fb6b0b33c449509ebeeabf02a7, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uB450\uAC74"
+      - material: HatSub
+        label: "\uC548\uAC10"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_21_CatSide
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_25_CowSide
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.2
+        front: 0.228
+        back: 0.227
+        top: 0.231
+        bottom: 0.17
+        n: 1.5
+        m: 2.84
+      earRoom:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.2
+        front: 0.228
+        back: 0.227
+        top: 0.231
+        bottom: 0.17
+        n: 1.5
+        m: 2.84
+    - id: Hat_PA_02_WaterKeeper
+      label: "\uBB3C\uC9C0\uAE30 \uD130\uBC88"
+      prefab: {fileID: 919132149155446097, guid: c3cdd7ab7914aad4780e3a99a094dc32, type: 3}
+      thumbnail: {fileID: 2800000, guid: 8edbeeae891bd4d4983658ee74fdf2cb, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uD130\uBC88"
+      - material: HatSub
+        label: "\uCC9C \uC8FC\uB984"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      - HairHighBunTail_01
+      - HairHighPonyTail_01
+      - HairPonyTail_01
+      - HairSidePonyTail_01
+      - HairTwinBunTail_01
+      - HairTwinBunTail_02
+      - HairTwinBunTail_03
+      - HairTwinTail_01
+      hairAbove: {x: 0, y: 0.9637, z: -0.2669, w: 0.7787}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0.6, z: 0.022}
+        side: 0.9
+        front: 0.9
+        back: 0.9
+        top: 0.9
+        bottom: 2
+        n: 2
+        m: 2
+    - id: Hat_PA_03_DustRider
+      label: "\uBAA8\uB798\uBC14\uB78C \uB77C\uC774\uB354 \uBA38\uB9BF\uC218\uAC74"
+      prefab: {fileID: 919132149155446097, guid: 5110a71cab64f394395ba51cf9b3a3b9, type: 3}
+      thumbnail: {fileID: 2800000, guid: 07214793f856dfc45a56f16ef5aa035f, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: HatMain
+        label: "\uBA38\uB9BF\uC218\uAC74"
+      - material: HatSub
+        label: "\uACE0\uAE00"
+      - material: HatAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: HatVisor
+        label: "\uBC14\uC774\uC800 \uC720\uB9AC"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_21_CatSide
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_25_CowSide
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.198
+        front: 0.234
+        back: 0.232
+        top: 0.231
+        bottom: 0.15
+        n: 2.45
+        m: 1.71
+      earRoom:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.198
+        front: 0.234
+        back: 0.232
+        top: 0.231
+        bottom: 0.15
+        n: 2.45
+        m: 1.71
+    - id: Hat_PA_04_RelicPriestess
+      label: "\uC720\uBB3C \uC0AC\uC81C \uBA38\uB9AC\uB760"
+      prefab: {fileID: 919132149155446097, guid: 3fee9a8baec39764b9766f7a539c0747, type: 3}
+      thumbnail: {fileID: 2800000, guid: 2f1f50f2b4b348d45bc62569ac5b0145, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uBA38\uB9AC\uB760"
+      - material: HatSub
+        label: "\uC120\uACFC \uBABB"
+      - material: HatAccent
+        label: "\uC1E0\uD310"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_21_CatSide
+      - Ears_25_CowSide
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Hat_PA_05_Scout
+      label: "\uC0AC\uB9C9 \uC815\uCC30\uBCD1 \uBAA8\uC790"
+      prefab: {fileID: 919132149155446097, guid: 4d03c65ed49ae8a40a4e8243295af106, type: 3}
+      thumbnail: {fileID: 2800000, guid: 4323cd01df049d44faede2fdf1cac0b5, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uBAA8\uC790"
+      - material: HatSub
+        label: "\uC548\uAC10\uACFC \uC8FC\uB984"
+      - material: HatAccent
+        label: "\uB367\uB304 \uCC9C"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_21_CatSide
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_25_CowSide
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.194
+        front: 0.206
+        back: 0.19
+        top: 0.2
+        bottom: 0.17
+        n: 2.1
+        m: 2.1
+      earRoom:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.194
+        front: 0.206
+        back: 0.19
+        top: 0.2
+        bottom: 0.17
+        n: 2.1
+        m: 2.1
+    - id: Hat_PA_06_SignalHunter
+      label: "\uC2E0\uD638 \uC0AC\uB0E5\uAFBC \uD5E4\uB4DC\uC14B"
+      prefab: {fileID: 919132149155446097, guid: 63e641ace4fed8a47b38c983faf35eee, type: 3}
+      thumbnail: {fileID: 2800000, guid: 3fd160d8bb645a844bb48b4e50c15e17, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: HatMain
+        label: "\uD5E4\uB4DC\uC14B"
+      - material: HatSub
+        label: "\uC5B4\uB450\uC6B4 \uBD80\uBD84"
+      - material: HatAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_21_CatSide
+      - Ears_25_CowSide
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Hat_PA_07_Mercenary
+      label: "\uAE30\uACC4\uD314 \uC6A9\uBCD1 \uACE0\uAE00"
+      prefab: {fileID: 919132149155446097, guid: 7f227ec28aa173f40b1a62ad7a85e813, type: 3}
+      thumbnail: {fileID: 2800000, guid: 411fac348bd045b4ca54a7b268f3d952, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uD14C\uB450\uB9AC"
+      - material: HatVisor
+        label: "\uBC14\uC774\uC800 \uC720\uB9AC"
+      hideModules: []
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Hat_PA_08_StreetMedic
+      label: "\uAC70\uB9AC\uC758 \uC758\uBB34\uAD00 \uB450\uAC74"
+      prefab: {fileID: 919132149155446097, guid: 75881d3541c64374cb6b468d913baec1, type: 3}
+      thumbnail: {fileID: 2800000, guid: 62447b8f2c540564e8da8ecec590e386, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uB450\uAC74"
+      - material: HatSub
+        label: "\uC548\uAC10"
+      - material: HatAccent
+        label: "\uC5BC\uB8E9"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_21_CatSide
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_25_CowSide
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.198
+        front: 0.249
+        back: 0.243
+        top: 0.213
+        bottom: 0.17
+        n: 1.42
+        m: 1.85
+      earRoom:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.198
+        front: 0.249
+        back: 0.243
+        top: 0.213
+        bottom: 0.17
+        n: 1.42
+        m: 1.85
+    - id: Hat_PA_09_Courier
+      label: "\uD3D0\uD5C8 \uBC30\uB2EC\uAFBC \uD5EC\uBA67"
+      prefab: {fileID: 919132149155446097, guid: d9fdcf8e80adadb4ea150a3b9122a447, type: 3}
+      thumbnail: {fileID: 2800000, guid: 55712d5749d453a42ae57da1c854cadc, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: HatMain
+        label: "\uD5EC\uBA67 \uAECD\uC9C8"
+      - material: HatSub
+        label: "\uAE01\uD78C \uC790\uAD6D"
+      - material: HatAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: HatVisor
+        label: "\uBC14\uC774\uC800 \uC720\uB9AC"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_21_CatSide
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_25_CowSide
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      - HairHighBunTail_01
+      - HairHighPonyTail_01
+      - HairPonyTail_01
+      - HairSidePonyTail_01
+      - HairTwinBunTail_01
+      - HairTwinBunTail_02
+      - HairTwinBunTail_03
+      - HairTwinTail_01
+      hairAbove: {x: 0, y: 0.9085, z: -0.4179, w: 0.7377}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0.835, z: 0.012}
+        side: 0.208
+        front: 0.214
+        back: 0.222
+        top: 0.2
+        bottom: 2.5
+        n: 2
+        m: 2
+    - id: Hat_PA_10_RuinHacker
+      label: "\uD3D0\uD5C8 \uD574\uCEE4 \uD6C4\uB4DC"
+      prefab: {fileID: 919132149155446097, guid: e790fbd8fc350a14b954fa153217839a, type: 3}
+      thumbnail: {fileID: 2800000, guid: 88a31b59a75a4974da8c14f68625f84a, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 1
+      colorNames:
+      - material: HatMain
+        label: "\uD6C4\uB4DC"
+      - material: HatSub
+        label: "\uB9C8\uC2A4\uD06C\uC640 \uC548\uAC10"
+      - material: HatAccent
+        label: "\uBE5B\uB098\uB294 \uBD80\uBD84"
+      - material: HatVisor
+        label: "\uBC14\uC774\uC800 \uC720\uB9AC"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_21_CatSide
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_25_CowSide
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.203
+        front: 0.24
+        back: 0.198
+        top: 0.2145
+        bottom: 0.15
+        n: 1.5
+        m: 1.7
+      earRoom:
+        center: {x: 0, y: 0.8, z: 0.022}
+        side: 0.203
+        front: 0.24
+        back: 0.198
+        top: 0.2145
+        bottom: 0.15
+        n: 1.5
+        m: 1.7
+    - id: Hat_PA_11_Driver
+      label: "\uD669\uBB34\uC9C0 \uC6B4\uC804\uC0AC \uACE0\uAE00"
+      prefab: {fileID: 919132149155446097, guid: 00e2ca92dc73bc14aacec508042f5978, type: 3}
+      thumbnail: {fileID: 2800000, guid: a5b112075d2eb924baaf3f6ad961db8c, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uAC00\uC8FD \uB760"
+      - material: HatSub
+        label: "\uB80C\uC988"
+      - material: HatAccent
+        label: "\uACE0\uAE00 \uD14C"
+      hideModules: []
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Hat_PA_12_Guard
+      label: "\uB9C8\uC744 \uACBD\uBE44 \uD22C\uAD6C"
+      prefab: {fileID: 919132149155446097, guid: d203e656dfe718942905b4519c920f1c, type: 3}
+      thumbnail: {fileID: 2800000, guid: 4e71c3ff008490442926a1ba3a69edc9, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uD22C\uAD6C"
+      - material: HatSub
+        label: "\uB179"
+      - material: HatAccent
+        label: "\uC5B4\uB450\uC6B4 \uC120"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      - HairHighBunTail_01
+      - HairHighPonyTail_01
+      - HairPonyTail_01
+      - HairSidePonyTail_01
+      - HairTwinBunTail_01
+      - HairTwinBunTail_02
+      - HairTwinBunTail_03
+      - HairTwinTail_01
+      hairAbove: {x: 0, y: 0.9513, z: -0.3082, w: 0.7544}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0.6, z: 0.022}
+        side: 0.9
+        front: 0.9
+        back: 0.9
+        top: 0.9
+        bottom: 2
+        n: 2
+        m: 2
+    - id: Hat_PA_13_Mechanic
+      label: "\uACE0\uCCA0 \uC815\uBE44\uC0AC \uC6A9\uC811 \uAC00\uBA74"
+      prefab: {fileID: 919132149155446097, guid: facc978c494fb8e45945b60cd5215b03, type: 3}
+      thumbnail: {fileID: 2800000, guid: 22e75a31905532846961d6d7c192dc77, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uC6A9\uC811 \uAC00\uBA74"
+      - material: HatSub
+        label: "\uB048\uACFC \uC548\uCABD"
+      - material: HatAccent
+        label: "\uCC3D \uD14C\uB450\uB9AC"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      - HairHighBunTail_01
+      - HairSidePonyTail_01
+      - HairTwinBunTail_01
+      - HairTwinBunTail_02
+      - HairTwinBunTail_03
+      - HairTwinTail_01
+      hairAbove: {x: 0, y: 1, z: 0, w: 9}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0.83, z: 0.022}
+        side: 0.204
+        front: 0.9
+        back: 0.9
+        top: 0.176
+        bottom: 2.5
+        n: 2.1
+        m: 2.6
+      earRoom:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+    - id: Hat_PA_14_Biker
+      label: "\uD669\uBB34\uC9C0 \uBC14\uC774\uCEE4 \uD5EC\uBA67"
+      prefab: {fileID: 919132149155446097, guid: 4daa8d763aef74e4d9ccd4751e6b874e, type: 3}
+      thumbnail: {fileID: 2800000, guid: 9f2e14668d4b0174ab121cee6ba58e6d, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uD5EC\uBA67 \uAECD\uC9C8"
+      - material: HatSub
+        label: "\uC548\uCABD\uACFC \uB179"
+      - material: HatAccent
+        label: "\uBCCF\uACFC \uB4F1"
+      - material: HatVisor
+        label: "\uB4F1 \uC720\uB9AC"
+      hideModules:
+      - Ears_10_Android
+      - Ears_11_AndroidShort
+      - Ears_12_AndroidPod
+      - Ears_20_CatTop
+      - Ears_21_CatSide
+      - Ears_22_DogTop
+      - Ears_24_RabbitTop
+      - Ears_25_CowSide
+      - Ears_26_RabbitUp
+      - Ears_27_RabbitFold
+      - HairExtra_01_Sprout
+      - HairExtra_02_Loop
+      - HairExtra_03_Forelock
+      - HairExtra_04_CrownTuft
+      - HairExtra_05_SideTuft
+      - Horn_01_DemonSmall
+      - Horn_02_DemonCurved
+      - Horn_03_OniPair
+      - Horn_04_OniSingle
+      - Horn_05_Horizontal
+      - Horn_06_UShape
+      - Horn_07_Ram
+      - Horn_08_Goat
+      - Horn_09_Antler
+      - Horn_10_Cow
+      - HairHighBunTail_01
+      - HairHighPonyTail_01
+      - HairPonyTail_01
+      - HairSidePonyTail_01
+      - HairTwinBunTail_01
+      - HairTwinBunTail_02
+      - HairTwinBunTail_03
+      - HairTwinTail_01
+      hairAbove: {x: 0, y: 0.9253, z: -0.3794, w: 0.7384}
+      pivot: {x: 0, y: 0.862, z: 0.022}
+      grow: 0
+      room:
+        center: {x: 0, y: 0, z: 0}
+        side: 0
+        front: 0
+        back: 0
+        top: 0
+        bottom: 0
+        n: 0
+        m: 0
+      earRoom:
+        center: {x: 0, y: 0.83, z: 0.03}
+        side: 0.202
+        front: 0.224
+        back: 0.201
+        top: 0.186
+        bottom: 2.5
+        n: 2
+        m: 1.97
+    - id: Hat_PA_15_Chief
+      label: "\uBB34\uB9AC\uC758 \uB450\uBAA9 \uC655\uAD00"
+      prefab: {fileID: 919132149155446097, guid: 7f6999454a8c9aa4c9c33a5c88d6d789, type: 3}
+      thumbnail: {fileID: 2800000, guid: 6e290a9257de7904f84df47d3e3beafd, type: 3}
+      malePrefab: {fileID: 0}
+      maleThumbnail: {fileID: 0}
+      fits: []
+      covers: 
+      maleOnly: 0
+      femaleOnly: 0
+      footPitch: 0
+      lift: 0
+      hideBelow: 0
+      gearMove: {x: 0, y: 0, z: 0}
+      gearTurn: {x: 0, y: 0, z: 0}
+      motionsOf: 
+      hides: []
+      hem: 0
+      canTuck: 0
+      tuckTop: 0
+      fullBody: 0
+      glows: 0
+      colorNames:
+      - material: HatMain
+        label: "\uC655\uAD00"
+      - material: HatSub
+        label: "\uC5B4\uB450\uC6B4 \uBD80\uBD84"
+      - material: HatAccent
+        label: "\uB179"
       hideModules: []
       hairAbove: {x: 0, y: 1, z: 0, w: 9}
       pivot: {x: 0, y: 0.862, z: 0.022}

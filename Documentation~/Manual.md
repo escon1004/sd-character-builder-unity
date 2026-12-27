@@ -63,7 +63,7 @@ A chat window that cannot open your project folder is not enough for this.
 |---|---|
 | Head | Hair, Eyes, Eyebrows, Mouth, Blush, Beard (mustache and beard), Ears, Horns |
 | Body | Body, Wings, Tail |
-| Outfit | Hat, Top, Bottom, Gloves, Shoes, Default (basic outfit). Modern, fantasy, sci-fi and 76 period outfits (Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea, royalty) |
+| Outfit | Hat, Top, Bottom, Gloves, Shoes, Default (basic outfit). Modern, fantasy, sci-fi, 76 period outfits (Stone Age, Rome, Three Kingdoms China, medieval Europe, Crusades, samurai, ninja, Joseon Korea, royalty) and 15 post-apocalyptic outfits |
 | Gear | Left hand, Right hand, Back, Waist: 49 items: swords, axes, hammers, spears, staffs, bows, shields, guns, beam weapons, grenades and work tools, with position, angle and size sliders |
 | Motion | Daily (moving, resting, greetings and feelings, dances, work) and Combat (by weapon): 149 motions to try on the character. A motion that needs a weapon or a tool puts it in the hand while it plays |
 
